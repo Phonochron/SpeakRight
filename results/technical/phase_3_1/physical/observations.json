@@ -1,0 +1,148 @@
+[
+  {
+    "source": "physical_microphone",
+    "duration_s": 10.099734800023725,
+    "partials_s": [
+      5.884961700008716
+    ],
+    "first_partial_s": 5.884961700008716,
+    "intervals_s": [],
+    "stop_to_final_s": 0.27359589998377487,
+    "inference_s": [
+      1.9610306000104174,
+      1.9698463999957312
+    ],
+    "rejected_frames": 0,
+    "peak_blocks": 59,
+    "incomplete": false,
+    "overload": false,
+    "trial": "silence10",
+    "threshold": 0.001,
+    "distinct_previews": 1,
+    "final_chars": 41,
+    "clean_start": true
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 30.08321679997607,
+    "partials_s": [
+      17.11362019999069,
+      18.528554699994856
+    ],
+    "first_partial_s": 17.11362019999069,
+    "intervals_s": [
+      1.4149345000041649
+    ],
+    "stop_to_final_s": 0.27834670001175255,
+    "inference_s": [
+      1.3200294999987818,
+      1.397416299994802,
+      1.2342614000081085
+    ],
+    "rejected_frames": 0,
+    "peak_blocks": 28,
+    "incomplete": false,
+    "overload": false,
+    "trial": "silence30",
+    "threshold": 0.001,
+    "distinct_previews": 2,
+    "final_chars": 15,
+    "clean_start": true
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 15.073742899985518,
+    "partials_s": [],
+    "first_partial_s": null,
+    "intervals_s": [],
+    "stop_to_final_s": 0.2756631000083871,
+    "inference_s": [],
+    "rejected_frames": 0,
+    "peak_blocks": 1,
+    "incomplete": false,
+    "overload": false,
+    "trial": "normal",
+    "threshold": 0.001,
+    "distinct_previews": 0,
+    "final_chars": 0,
+    "clean_start": true
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 15.078387100016698,
+    "partials_s": [],
+    "first_partial_s": null,
+    "intervals_s": [],
+    "stop_to_final_s": 0.3005803999840282,
+    "inference_s": [
+      1.1398695999814663
+    ],
+    "rejected_frames": 0,
+    "peak_blocks": 22,
+    "incomplete": false,
+    "overload": false,
+    "trial": "quiet",
+    "threshold": 0.001,
+    "distinct_previews": 0,
+    "final_chars": 10,
+    "clean_start": true
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 20.07350800000131,
+    "partials_s": [],
+    "first_partial_s": null,
+    "intervals_s": [],
+    "stop_to_final_s": 0.2752516999898944,
+    "inference_s": [],
+    "rejected_frames": 0,
+    "peak_blocks": 1,
+    "incomplete": false,
+    "overload": false,
+    "trial": "pauses",
+    "threshold": 0.001,
+    "distinct_previews": 0,
+    "final_chars": 0,
+    "clean_start": true
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 22.082191900000907,
+    "partials_s": [],
+    "first_partial_s": null,
+    "intervals_s": [],
+    "stop_to_final_s": 1.3581303999817465,
+    "inference_s": [
+      1.1003719000145793
+    ],
+    "rejected_frames": 0,
+    "peak_blocks": 1,
+    "incomplete": false,
+    "overload": false,
+    "trial": "tail",
+    "threshold": 0.001,
+    "distinct_previews": 0,
+    "final_chars": 10,
+    "clean_start": true
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 36.069246200000634,
+    "partials_s": [],
+    "first_partial_s": null,
+    "intervals_s": [],
+    "stop_to_final_s": 1.1824527999851853,
+    "inference_s": [
+      0.9182735999929719
+    ],
+    "rejected_frames": 0,
+    "peak_blocks": 1,
+    "incomplete": false,
+    "overload": false,
+    "trial": "long",
+    "threshold": 0.001,
+    "distinct_previews": 0,
+    "final_chars": 3,
+    "clean_start": true
+  }
+]

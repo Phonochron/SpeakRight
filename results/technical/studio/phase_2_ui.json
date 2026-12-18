@@ -1,0 +1,67 @@
+{
+  "partials": [
+    {
+      "at_s": 3.049514199999976,
+      "preview": "Good morning, everyone.",
+      "committed": "",
+      "mapped": true,
+      "frames": 48000
+    },
+    {
+      "at_s": 5.7420932999993965,
+      "preview": "Today we will discuss speech recognition.",
+      "committed": "Good morning everyone.",
+      "mapped": true,
+      "frames": 91200
+    },
+    {
+      "at_s": 8.080243899999914,
+      "preview": "Good morning everyone.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition.",
+      "mapped": true,
+      "frames": 128800
+    },
+    {
+      "at_s": 10.411906999999701,
+      "preview": "Today we will discuss speech recognition.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone.",
+      "mapped": true,
+      "frames": 165600
+    },
+    {
+      "at_s": 12.692118799999662,
+      "preview": "Good morning everyone.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition.",
+      "mapped": true,
+      "frames": 202400
+    },
+    {
+      "at_s": 14.841754400000355,
+      "preview": "Today we will discuss speed.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone.",
+      "mapped": true,
+      "frames": 236800
+    },
+    {
+      "at_s": 16.07587909999893,
+      "preview": "Today we will discuss speech recognition.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone.",
+      "mapped": true,
+      "frames": 256800
+    },
+    {
+      "at_s": 18.458418599999277,
+      "preview": "Good morning everyone.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition.",
+      "mapped": true,
+      "frames": 294400
+    }
+  ],
+  "final": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition.",
+  "heading": "Final transcript",
+  "frames": 327680,
+  "largest_tick_gap_s": 0.5929078000008303,
+  "ticks": 2536,
+  "worker_released": true,
+  "geometry": "790x630+130+130"
+}

@@ -1,0 +1,29 @@
+test_capture_failure (test_application.DesktopTests.test_capture_failure) ... ok
+test_close_initializing (test_application.DesktopTests.test_close_initializing) ... ok
+test_motion_controls (test_application.DesktopTests.test_motion_controls) ... ok
+test_no_inputs (test_application.DesktopTests.test_no_inputs) ... ok
+test_stale_session (test_application.DesktopTests.test_stale_session) ... ok
+test_start_failure (test_application.DesktopTests.test_start_failure) ... ok
+test_start_stop_final_clear (test_application.DesktopTests.test_start_stop_final_clear) ... ok
+test_conversion (test_audio.AudioTests.test_conversion) ... ok
+test_invalid (test_audio.AudioTests.test_invalid) ... ok
+test_pcm_stereo (test_audio.AudioTests.test_pcm_stereo) ... ok
+test_capture_during_decode_and_overload (test_streaming.EngineTests.test_capture_during_decode_and_overload) ... ok
+test_device_lifecycle (test_streaming.EngineTests.test_device_lifecycle) ... ok
+test_device_overflow (test_streaming.EngineTests.test_device_overflow) ... ok
+test_disconnect (test_streaming.EngineTests.test_disconnect) ... ok
+test_inference_failure (test_streaming.EngineTests.test_inference_failure) ... ok
+test_isolation (test_streaming.EngineTests.test_isolation) ... ok
+test_limits (test_streaming.EngineTests.test_limits) ... ok
+test_live_replacement_and_final (test_streaming.EngineTests.test_live_replacement_and_final) ... ok
+test_long_continuous (test_streaming.EngineTests.test_long_continuous) ... ok
+test_no_device (test_streaming.EngineTests.test_no_device) ... ok
+test_pause_and_flush (test_streaming.EngineTests.test_pause_and_flush) ... ok
+test_resampled_tail (test_streaming.EngineTests.test_resampled_tail) ... ok
+test_silence (test_streaming.EngineTests.test_silence) ... ok
+test_stop_during_decode (test_streaming.EngineTests.test_stop_during_decode) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 3.067s
+
+OK

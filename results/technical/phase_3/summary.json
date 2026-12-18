@@ -1,0 +1,50 @@
+{
+  "clean": {
+    "samples": 24,
+    "words": 553,
+    "substitutions": 33,
+    "deletions": 5,
+    "insertions": 6,
+    "wer": 0.07956600361663653,
+    "failures": 0,
+    "empty_predictions": 0,
+    "median_inference_s": 2.367121550007141,
+    "rtf": 0.2524389044491165
+  },
+  "noise20": {
+    "samples": 24,
+    "words": 553,
+    "substitutions": 38,
+    "deletions": 6,
+    "insertions": 10,
+    "wer": 0.09764918625678119,
+    "failures": 0,
+    "empty_predictions": 0,
+    "median_inference_s": 2.346848150002188,
+    "rtf": 0.24368033131256026
+  },
+  "noise10": {
+    "samples": 24,
+    "words": 553,
+    "substitutions": 72,
+    "deletions": 14,
+    "insertions": 22,
+    "wer": 0.19529837251356238,
+    "failures": 0,
+    "empty_predictions": 0,
+    "median_inference_s": 2.359522200000356,
+    "rtf": 0.25157417299977003
+  },
+  "incremental": {
+    "samples": 24,
+    "words": 553,
+    "substitutions": 15,
+    "deletions": 403,
+    "insertions": 3,
+    "wer": 0.7613019891500904,
+    "failures": 0,
+    "empty_predictions": 17,
+    "median_inference_s": 0.0,
+    "rtf": 0.3399457749123649
+  }
+}

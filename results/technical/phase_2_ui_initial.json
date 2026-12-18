@@ -1,0 +1,18 @@
+{
+  "partials": [
+    {
+      "at_s": 5.583296900000278,
+      "preview": "Good morning, everyone.",
+      "committed": "",
+      "mapped": true,
+      "frames": 88800
+    }
+  ],
+  "final": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition.",
+  "heading": "Final transcript",
+  "frames": 163840,
+  "largest_tick_gap_s": 0.28877880000072764,
+  "ticks": 3393,
+  "worker_released": true,
+  "geometry": "680x617+52+52"
+}

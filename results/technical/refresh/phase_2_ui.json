@@ -1,0 +1,53 @@
+{
+  "partials": [
+    {
+      "at_s": 4.0785295000005135,
+      "preview": "Good morning, everyone.",
+      "committed": "",
+      "mapped": true,
+      "frames": 64800
+    },
+    {
+      "at_s": 8.445524599999771,
+      "preview": "Good morning everyone.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition.",
+      "mapped": true,
+      "frames": 134400
+    },
+    {
+      "at_s": 11.061376699999528,
+      "preview": "Today we will discuss speech recognition.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone.",
+      "mapped": true,
+      "frames": 176000
+    },
+    {
+      "at_s": 14.680174099999931,
+      "preview": "Today we will discuss",
+      "committed": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone.",
+      "mapped": true,
+      "frames": 234400
+    },
+    {
+      "at_s": 16.042888800000583,
+      "preview": "Today we will discuss speech recognition.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone.",
+      "mapped": true,
+      "frames": 256000
+    },
+    {
+      "at_s": 18.30967310000051,
+      "preview": "Good morning everyone.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition.",
+      "mapped": true,
+      "frames": 292000
+    }
+  ],
+  "final": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition.",
+  "heading": "Final transcript",
+  "frames": 327680,
+  "largest_tick_gap_s": 1.1178295999998227,
+  "ticks": 4009,
+  "worker_released": true,
+  "geometry": "710x587+52+52"
+}

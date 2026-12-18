@@ -1,0 +1,590 @@
+{
+  "rms": {
+    "n": 20,
+    "words": 531,
+    "substitutions": 25,
+    "deletions": 397,
+    "insertions": 7,
+    "wer": 0.807909604519774,
+    "empty": 13,
+    "detected": 7,
+    "inference_calls": 45,
+    "rejected_frames": 0,
+    "overloads": 0,
+    "failures": 0,
+    "timing": {
+      "first_partial_s": {
+        "n": 6,
+        "median": 2.6747142499807524,
+        "min": 1.809616599988658,
+        "max": 2.880308199994033
+      },
+      "stop_to_final_s": {
+        "n": 20,
+        "median": 0.00024280001525767148,
+        "min": 0.00014180000289343297,
+        "max": 4.951787400001194
+      },
+      "inference_s": {
+        "n": 20,
+        "median": 0.0,
+        "min": 0,
+        "max": 15.979075999988709
+      }
+    },
+    "probes": [
+      {
+        "sample": "silence",
+        "condition": "rms",
+        "reference": "",
+        "prediction": "",
+        "audio_s": 2.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": [],
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00027660001069307327,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.000404599995818,
+        "overload": false,
+        "failure": null
+      },
+      {
+        "sample": "noise",
+        "condition": "rms",
+        "reference": "",
+        "prediction": "",
+        "audio_s": 2.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": [],
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00020100001711398363,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.0002138999989256,
+        "overload": false,
+        "failure": null
+      },
+      {
+        "sample": "quiet",
+        "condition": "rms",
+        "reference": "If you want to be close to the action you're going to have to get in early to get a camping site close to the music.",
+        "prediction": "",
+        "audio_s": 9.24,
+        "substitutions": 0,
+        "deletions": 27,
+        "insertions": 0,
+        "words": 27,
+        "alignment": [
+          {
+            "type": "delete",
+            "ref_start_idx": 0,
+            "ref_end_idx": 27,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 0
+          }
+        ],
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00027910000062547624,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 9.241545500000939,
+        "overload": false,
+        "failure": null
+      },
+      {
+        "sample": "noisy",
+        "condition": "rms",
+        "reference": "If you want to be close to the action you're going to have to get in early to get a camping site close to the music.",
+        "prediction": "That's really nice.",
+        "audio_s": 9.24,
+        "substitutions": 4,
+        "deletions": 23,
+        "insertions": 0,
+        "words": 27,
+        "alignment": [
+          {
+            "type": "substitute",
+            "ref_start_idx": 0,
+            "ref_end_idx": 4,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 4
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 4,
+            "ref_end_idx": 27,
+            "hyp_start_idx": 4,
+            "hyp_end_idx": 4
+          }
+        ],
+        "inference_calls": 1,
+        "inference_s": 1.0462727000121959,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.0001604999997653067,
+        "rejected_frames": 0,
+        "peak_blocks": 20,
+        "capture_s": 9.240506500005722,
+        "overload": false,
+        "failure": null
+      },
+      {
+        "sample": "pause",
+        "condition": "rms",
+        "reference": "If you want to be close to the action you're going to have to get in early to get a camping site close to the music. One of the most common methods used to illustrate the importance of socialization is to draw upon the few unfortunate cases of children who were, through neglect, misfortune, or wilful abuse, not socialized by adults while they were growing up.",
+        "prediction": "I have to get in the game. one of the most common who were 3-0.",
+        "audio_s": 28.24,
+        "substitutions": 4,
+        "deletions": 51,
+        "insertions": 0,
+        "words": 67,
+        "alignment": [
+          {
+            "type": "substitute",
+            "ref_start_idx": 0,
+            "ref_end_idx": 1,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 1
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 1,
+            "ref_end_idx": 13,
+            "hyp_start_idx": 1,
+            "hyp_end_idx": 1
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 13,
+            "ref_end_idx": 17,
+            "hyp_start_idx": 1,
+            "hyp_end_idx": 5
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 17,
+            "ref_end_idx": 25,
+            "hyp_start_idx": 5,
+            "hyp_end_idx": 5
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 25,
+            "ref_end_idx": 26,
+            "hyp_start_idx": 5,
+            "hyp_end_idx": 6
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 26,
+            "ref_end_idx": 27,
+            "hyp_start_idx": 6,
+            "hyp_end_idx": 7
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 27,
+            "ref_end_idx": 32,
+            "hyp_start_idx": 7,
+            "hyp_end_idx": 12
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 32,
+            "ref_end_idx": 50,
+            "hyp_start_idx": 12,
+            "hyp_end_idx": 12
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 50,
+            "ref_end_idx": 52,
+            "hyp_start_idx": 12,
+            "hyp_end_idx": 14
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 52,
+            "ref_end_idx": 54,
+            "hyp_start_idx": 14,
+            "hyp_end_idx": 16
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 54,
+            "ref_end_idx": 67,
+            "hyp_start_idx": 16,
+            "hyp_end_idx": 16
+          }
+        ],
+        "inference_calls": 3,
+        "inference_s": 3.0587838999927044,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.0003244000254198909,
+        "rejected_frames": 0,
+        "peak_blocks": 21,
+        "capture_s": 28.240648399980273,
+        "overload": false,
+        "failure": null
+      }
+    ]
+  },
+  "silero": {
+    "n": 20,
+    "words": 531,
+    "substitutions": 37,
+    "deletions": 16,
+    "insertions": 10,
+    "wer": 0.11864406779661017,
+    "empty": 0,
+    "detected": 20,
+    "inference_calls": 138,
+    "rejected_frames": 0,
+    "overloads": 0,
+    "failures": 0,
+    "timing": {
+      "first_partial_s": {
+        "n": 20,
+        "median": 2.5604732500069076,
+        "min": 2.015264899993781,
+        "max": 3.898536699998658
+      },
+      "stop_to_final_s": {
+        "n": 20,
+        "median": 2.5874927999975625,
+        "min": 0.001648000004934147,
+        "max": 4.502562000008766
+      },
+      "inference_s": {
+        "n": 20,
+        "median": 11.473344150013872,
+        "min": 6.005025700025726,
+        "max": 22.181821399979526
+      }
+    },
+    "probes": [
+      {
+        "sample": "silence",
+        "condition": "silero",
+        "reference": "",
+        "prediction": "",
+        "audio_s": 2.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": [],
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.002215399988926947,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.0004639000108,
+        "overload": false,
+        "failure": null,
+        "vad_s": 0.1032596999721136,
+        "vad_frames": 63
+      },
+      {
+        "sample": "noise",
+        "condition": "silero",
+        "reference": "",
+        "prediction": "",
+        "audio_s": 2.0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": [],
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.0027981999737676233,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.000459000002593,
+        "overload": false,
+        "failure": null,
+        "vad_s": 0.11672380022355355,
+        "vad_frames": 63
+      },
+      {
+        "sample": "quiet",
+        "condition": "silero",
+        "reference": "If you want to be close to the action you're going to have to get in early to get a camping site close to the music.",
+        "prediction": "If you want to be close to the action, you've got to have to get in early to get a camping site closer to the music.",
+        "audio_s": 9.24,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 27,
+        "alignment": [
+          {
+            "type": "equal",
+            "ref_start_idx": 0,
+            "ref_end_idx": 10,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 10
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 10,
+            "ref_end_idx": 12,
+            "hyp_start_idx": 10,
+            "hyp_end_idx": 12
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 12,
+            "ref_end_idx": 23,
+            "hyp_start_idx": 12,
+            "hyp_end_idx": 23
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 23,
+            "ref_end_idx": 24,
+            "hyp_start_idx": 23,
+            "hyp_end_idx": 24
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 24,
+            "ref_end_idx": 27,
+            "hyp_start_idx": 24,
+            "hyp_end_idx": 27
+          }
+        ],
+        "inference_calls": 5,
+        "inference_s": 10.053568400035147,
+        "first_partial_s": 3.5270981000212487,
+        "preview_count": 3,
+        "intervals_s": [
+          1.7094616999966092,
+          1.937022900005104
+        ],
+        "stop_to_final_s": 3.179758699989179,
+        "rejected_frames": 0,
+        "peak_blocks": 41,
+        "capture_s": 9.240676600020379,
+        "overload": false,
+        "failure": null,
+        "vad_s": 0.20789869959116913,
+        "vad_frames": 289
+      },
+      {
+        "sample": "noisy",
+        "condition": "silero",
+        "reference": "If you want to be close to the action you're going to have to get in early to get a camping site close to the music.",
+        "prediction": "If you want to be closer to the atom, that's the way you get in early to get a camping site closer to music.",
+        "audio_s": 9.24,
+        "substitutions": 8,
+        "deletions": 2,
+        "insertions": 0,
+        "words": 27,
+        "alignment": [
+          {
+            "type": "equal",
+            "ref_start_idx": 0,
+            "ref_end_idx": 5,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 5
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 5,
+            "ref_end_idx": 6,
+            "hyp_start_idx": 5,
+            "hyp_end_idx": 6
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 6,
+            "ref_end_idx": 8,
+            "hyp_start_idx": 6,
+            "hyp_end_idx": 8
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 8,
+            "ref_end_idx": 14,
+            "hyp_start_idx": 8,
+            "hyp_end_idx": 14
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 14,
+            "ref_end_idx": 15,
+            "hyp_start_idx": 14,
+            "hyp_end_idx": 14
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 15,
+            "ref_end_idx": 23,
+            "hyp_start_idx": 14,
+            "hyp_end_idx": 22
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 23,
+            "ref_end_idx": 24,
+            "hyp_start_idx": 22,
+            "hyp_end_idx": 23
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 24,
+            "ref_end_idx": 25,
+            "hyp_start_idx": 23,
+            "hyp_end_idx": 24
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 25,
+            "ref_end_idx": 26,
+            "hyp_start_idx": 24,
+            "hyp_end_idx": 24
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 26,
+            "ref_end_idx": 27,
+            "hyp_start_idx": 24,
+            "hyp_end_idx": 25
+          }
+        ],
+        "inference_calls": 5,
+        "inference_s": 9.994744299998274,
+        "first_partial_s": 3.8203196999966167,
+        "preview_count": 3,
+        "intervals_s": [
+          1.842761400010204,
+          1.7806869999913033
+        ],
+        "stop_to_final_s": 3.0244738000037614,
+        "rejected_frames": 0,
+        "peak_blocks": 37,
+        "capture_s": 9.240258200006792,
+        "overload": false,
+        "failure": null,
+        "vad_s": 0.22756919983658008,
+        "vad_frames": 289
+      },
+      {
+        "sample": "pause",
+        "condition": "silero",
+        "reference": "If you want to be close to the action you're going to have to get in early to get a camping site close to the music. One of the most common methods used to illustrate the importance of socialization is to draw upon the few unfortunate cases of children who were, through neglect, misfortune, or wilful abuse, not socialized by adults while they were growing up.",
+        "prediction": "If you want to be close to the action, you've got to have to get in early to get a camping site close to music. One of the most common methods used to illustrate the importance of socialization is to draw upon the few unfortunate cases of children who were through neglect, misfortune, or willful abuse not socialized by adults while they were growing up.",
+        "audio_s": 28.24,
+        "substitutions": 3,
+        "deletions": 1,
+        "insertions": 0,
+        "words": 67,
+        "alignment": [
+          {
+            "type": "equal",
+            "ref_start_idx": 0,
+            "ref_end_idx": 10,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 10
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 10,
+            "ref_end_idx": 12,
+            "hyp_start_idx": 10,
+            "hyp_end_idx": 12
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 12,
+            "ref_end_idx": 25,
+            "hyp_start_idx": 12,
+            "hyp_end_idx": 25
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 25,
+            "ref_end_idx": 26,
+            "hyp_start_idx": 25,
+            "hyp_end_idx": 25
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 26,
+            "ref_end_idx": 56,
+            "hyp_start_idx": 25,
+            "hyp_end_idx": 55
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 56,
+            "ref_end_idx": 57,
+            "hyp_start_idx": 55,
+            "hyp_end_idx": 56
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 57,
+            "ref_end_idx": 67,
+            "hyp_start_idx": 56,
+            "hyp_end_idx": 66
+          }
+        ],
+        "inference_calls": 14,
+        "inference_s": 28.16123899995,
+        "first_partial_s": 3.849045800016029,
+        "preview_count": 11,
+        "intervals_s": [
+          1.8376239000062924,
+          2.029730899987044,
+          2.512401200016029,
+          3.483667799999239,
+          1.3638287999783643,
+          1.5728838000213727,
+          1.6883380999788642,
+          2.2762859000067692,
+          2.4903960000083316,
+          3.0993321999849286
+        ],
+        "stop_to_final_s": 2.4366869000077713,
+        "rejected_frames": 0,
+        "peak_blocks": 96,
+        "capture_s": 28.24035130001721,
+        "overload": false,
+        "failure": null,
+        "vad_s": 0.45814849992166273,
+        "vad_frames": 883
+      }
+    ],
+    "vad_ms_per_frame": 0.6923463798211734
+  }
+}

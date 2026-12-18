@@ -1,0 +1,12 @@
+{
+  "status": "participants_available_awaiting_sessions",
+  "required_participants": 5,
+  "participant_ids_reserved": ["P01", "P02", "P03", "P04", "P05"],
+  "participants_observed": 0,
+  "consented_participants": 0,
+  "completed_participants": 0,
+  "task_statistics": null,
+  "questionnaire_statistics": null,
+  "technical_statistics": null,
+  "feedback_themes": null
+}

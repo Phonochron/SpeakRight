@@ -1,0 +1,39 @@
+{
+  "partials": [
+    {
+      "at_s": 3.1891888000009203,
+      "preview": "Good morning, everyone.",
+      "committed": "",
+      "mapped": true,
+      "frames": 50400
+    },
+    {
+      "at_s": 6.022634099999777,
+      "preview": "Today we will discuss speech recognition.",
+      "committed": "Good morning everyone.",
+      "mapped": true,
+      "frames": 95200
+    },
+    {
+      "at_s": 13.67258159999983,
+      "preview": "Good morning everyone.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition.",
+      "mapped": true,
+      "frames": 218400
+    },
+    {
+      "at_s": 16.490613699999813,
+      "preview": "Today we will discuss speech recognition.",
+      "committed": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone.",
+      "mapped": true,
+      "frames": 263200
+    }
+  ],
+  "final": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition.",
+  "heading": "Final transcript",
+  "frames": 327680,
+  "largest_tick_gap_s": 0.19546919999993406,
+  "ticks": 1748,
+  "worker_released": true,
+  "geometry": "988x788+32+32"
+}

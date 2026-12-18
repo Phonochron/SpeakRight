@@ -1,0 +1,13 @@
+{
+  "source": "microphone",
+  "duration_s": 30.040013899997575,
+  "partials_s": [],
+  "first_partial_s": null,
+  "intervals_s": [],
+  "stop_to_final_s": 0.2676848999981303,
+  "inference_s": [],
+  "rejected_frames": 0,
+  "peak_blocks": 1,
+  "incomplete": false,
+  "overload": false
+}

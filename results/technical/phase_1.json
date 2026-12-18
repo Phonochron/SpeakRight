@@ -1,0 +1,278 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "python": "3.12.16",
+  "threads": 8,
+  "versions": {
+    "torch": "2.9.1+cpu",
+    "transformers": "4.57.3",
+    "numpy": "2.5.5",
+    "soundfile": "0.14.0",
+    "sounddevice": "0.5.6",
+    "soxr": "1.2.0"
+  },
+  "sha256": "8e6e09180c35832b03b8d34721c2e18b5d2e52a9adac0f4647c7a48f0684e974",
+  "baseline": {
+    "audio_s": 5.12,
+    "text": "Good morning everyone. Today we will discuss speech recognition.",
+    "inference_s": 1.4082422999999835,
+    "warm_s": 1.4145544999992126,
+    "warm_text": "Good morning everyone. Today we will discuss speech recognition."
+  },
+  "audio_s": 10.24,
+  "runs": [
+    {
+      "window_s": 12,
+      "update_s": 1,
+      "events": [
+        {
+          "kind": "partial",
+          "segment": 0,
+          "text": "Good morning, everyone.",
+          "audio_s": 1.0,
+          "inference_s": 1.0164593999998033,
+          "backlog": 20,
+          "at_s": 2.0171903999998904,
+          "fed": 32000
+        },
+        {
+          "kind": "partial",
+          "segment": 0,
+          "text": "Good morning everyone.",
+          "audio_s": 2.0,
+          "inference_s": 0.9330929999996442,
+          "backlog": 19,
+          "at_s": 2.950855999999476,
+          "fed": 47200
+        },
+        {
+          "kind": "commit",
+          "segment": 0,
+          "text": "Good morning everyone.",
+          "audio_s": 2.05,
+          "inference_s": 0.9212261999982729,
+          "backlog": 36,
+          "at_s": 3.8721946999994543,
+          "fed": 61600
+        },
+        {
+          "kind": "partial",
+          "segment": 1,
+          "text": "Today we will discuss speech recognition.",
+          "audio_s": 1.8,
+          "inference_s": 1.2316647000006924,
+          "backlog": 25,
+          "at_s": 5.104780399999072,
+          "fed": 81600
+        },
+        {
+          "kind": "commit",
+          "segment": 1,
+          "text": "Today we will discuss speech recognition.",
+          "audio_s": 3.05,
+          "inference_s": 1.1286423000001378,
+          "backlog": 22,
+          "at_s": 6.233940699999948,
+          "fed": 99200
+        },
+        {
+          "kind": "partial",
+          "segment": 2,
+          "text": "Good morning everyone!",
+          "audio_s": 1.1,
+          "inference_s": 0.998037999999724,
+          "backlog": 20,
+          "at_s": 7.2324333999986266,
+          "fed": 115200
+        },
+        {
+          "kind": "commit",
+          "segment": 2,
+          "text": "Good morning everyone.",
+          "audio_s": 2.1,
+          "inference_s": 1.011533299999428,
+          "backlog": 20,
+          "at_s": 8.244408099999418,
+          "fed": 131200
+        },
+        {
+          "kind": "partial",
+          "segment": 3,
+          "text": "Today we will discuss",
+          "audio_s": 1.0,
+          "inference_s": 1.078654099999767,
+          "backlog": 22,
+          "at_s": 9.323670399999173,
+          "fed": 148800
+        },
+        {
+          "kind": "partial",
+          "segment": 3,
+          "text": "Today we will discuss speech recognition.",
+          "audio_s": 2.1,
+          "inference_s": 1.3772750000007363,
+          "backlog": 19,
+          "at_s": 10.701593199999479,
+          "fed": 163840
+        },
+        {
+          "kind": "commit",
+          "segment": 3,
+          "text": "Today we will discuss speech recognition.",
+          "audio_s": 3.0,
+          "inference_s": 1.326840199999424,
+          "backlog": 1,
+          "at_s": 12.029120299999704,
+          "fed": 163840
+        },
+        {
+          "kind": "final",
+          "text": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition.",
+          "at_s": 12.029298899999048,
+          "fed": 163840
+        }
+      ],
+      "stop_s": 10.24040099999911,
+      "first_partial_s": 2.0171903999998904,
+      "intervals_s": [
+        0.9336655999995855,
+        2.153924399999596,
+        2.1276529999995546,
+        2.0912370000005467
+      ],
+      "peak_blocks": 36,
+      "accepted_frames": 163840,
+      "rejected_frames": 0,
+      "error": null,
+      "stop_to_final_s": 1.788897899999938,
+      "frames_fed_during_calls": [
+        16000,
+        15200,
+        14400,
+        20000,
+        17600,
+        16000,
+        16000,
+        17600,
+        15040,
+        0
+      ],
+      "changed": true
+    },
+    {
+      "window_s": 6,
+      "update_s": 1.5,
+      "events": [
+        {
+          "kind": "partial",
+          "segment": 0,
+          "text": "Good morning everyone.",
+          "audio_s": 1.5,
+          "inference_s": 1.1564103000000614,
+          "backlog": 23,
+          "at_s": 2.656834900000831,
+          "fed": 42400
+        },
+        {
+          "kind": "commit",
+          "segment": 0,
+          "text": "Good morning everyone.",
+          "audio_s": 2.05,
+          "inference_s": 0.9977978999995685,
+          "backlog": 32,
+          "at_s": 3.655076300001383,
+          "fed": 58400
+        },
+        {
+          "kind": "partial",
+          "segment": 1,
+          "text": "Today we will discuss speech",
+          "audio_s": 1.6,
+          "inference_s": 1.183139900000242,
+          "backlog": 23,
+          "at_s": 4.839065699999992,
+          "fed": 76800
+        },
+        {
+          "kind": "commit",
+          "segment": 1,
+          "text": "Today we will discuss speech recognition.",
+          "audio_s": 3.05,
+          "inference_s": 1.2142718000013701,
+          "backlog": 24,
+          "at_s": 6.314893500000835,
+          "fed": 100800
+        },
+        {
+          "kind": "partial",
+          "segment": 2,
+          "text": "Good morning everyone.",
+          "audio_s": 1.5,
+          "inference_s": 1.1003550000004907,
+          "backlog": 22,
+          "at_s": 7.7011369000010745,
+          "fed": 123200
+        },
+        {
+          "kind": "commit",
+          "segment": 2,
+          "text": "Good morning everyone.",
+          "audio_s": 2.1,
+          "inference_s": 1.0387245000001712,
+          "backlog": 30,
+          "at_s": 8.740255400000024,
+          "fed": 139200
+        },
+        {
+          "kind": "partial",
+          "segment": 3,
+          "text": "Today we will discuss speech",
+          "audio_s": 1.5,
+          "inference_s": 1.3294396000001143,
+          "backlog": 27,
+          "at_s": 10.070482000000993,
+          "fed": 160800
+        },
+        {
+          "kind": "commit",
+          "segment": 3,
+          "text": "Today we will discuss speech recognition.",
+          "audio_s": 3.0,
+          "inference_s": 1.3485008000006928,
+          "backlog": 1,
+          "at_s": 11.549182700000529,
+          "fed": 163840
+        },
+        {
+          "kind": "final",
+          "text": "Good morning everyone. Today we will discuss speech recognition. Good morning everyone. Today we will discuss speech recognition.",
+          "at_s": 11.549377100000129,
+          "fed": 163840
+        }
+      ],
+      "stop_s": 10.240831099999923,
+      "first_partial_s": 2.656834900000831,
+      "intervals_s": [
+        2.182230799999161,
+        2.8620712000010826,
+        2.3693450999999186
+      ],
+      "peak_blocks": 32,
+      "accepted_frames": 163840,
+      "rejected_frames": 0,
+      "error": null,
+      "stop_to_final_s": 1.3085460000002058,
+      "frames_fed_during_calls": [
+        18400,
+        16000,
+        18400,
+        19200,
+        17600,
+        16000,
+        21600,
+        640
+      ],
+      "changed": true
+    }
+  ]
+}

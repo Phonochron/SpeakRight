@@ -1,0 +1,5 @@
+{
+  "threshold": 0.001,
+  "onset": 0.08,
+  "selected_by": "low-noise controls, empty count, WER, higher threshold"
+}

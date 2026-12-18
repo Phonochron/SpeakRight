@@ -1,0 +1,310 @@
+[
+  {
+    "row": 361,
+    "role": "evaluation",
+    "max_rms": 0.0018219026969745755,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 101,
+    "role": "evaluation",
+    "max_rms": 0.003465540474280715,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 646,
+    "role": "evaluation",
+    "max_rms": 0.0020038546063005924,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 242,
+    "role": "evaluation",
+    "max_rms": 0.0903930589556694,
+    "longest_run_blocks": 44,
+    "empty": false
+  },
+  {
+    "row": 233,
+    "role": "evaluation",
+    "max_rms": 0.010055262595415115,
+    "longest_run_blocks": 1,
+    "empty": true
+  },
+  {
+    "row": 147,
+    "role": "evaluation",
+    "max_rms": 0.00286768632940948,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 329,
+    "role": "evaluation",
+    "max_rms": 0.20979967713356018,
+    "longest_run_blocks": 44,
+    "empty": false
+  },
+  {
+    "row": 273,
+    "role": "evaluation",
+    "max_rms": 0.0078329062089324,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 200,
+    "role": "evaluation",
+    "max_rms": 0.003515553427860141,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 269,
+    "role": "evaluation",
+    "max_rms": 0.002102356171235442,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 262,
+    "role": "evaluation",
+    "max_rms": 0.12795057892799377,
+    "longest_run_blocks": 34,
+    "empty": false
+  },
+  {
+    "row": 261,
+    "role": "evaluation",
+    "max_rms": 0.001090315985493362,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 51,
+    "role": "evaluation",
+    "max_rms": 0.0023129063192754984,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 524,
+    "role": "evaluation",
+    "max_rms": 0.0035312294494360685,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 296,
+    "role": "evaluation",
+    "max_rms": 0.09308502078056335,
+    "longest_run_blocks": 20,
+    "empty": false
+  },
+  {
+    "row": 557,
+    "role": "evaluation",
+    "max_rms": 0.009614438749849796,
+    "longest_run_blocks": 2,
+    "empty": false
+  },
+  {
+    "row": 66,
+    "role": "evaluation",
+    "max_rms": 0.0032456705812364817,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 278,
+    "role": "evaluation",
+    "max_rms": 0.17408397793769836,
+    "longest_run_blocks": 33,
+    "empty": false
+  },
+  {
+    "row": 582,
+    "role": "evaluation",
+    "max_rms": 0.0019019503379240632,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 604,
+    "role": "evaluation",
+    "max_rms": 0.002883532550185919,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 334,
+    "role": "evaluation",
+    "max_rms": 0.18813727796077728,
+    "longest_run_blocks": 47,
+    "empty": false
+  },
+  {
+    "row": 83,
+    "role": "evaluation",
+    "max_rms": 0.00382186914794147,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 118,
+    "role": "evaluation",
+    "max_rms": 0.0009626745013520122,
+    "longest_run_blocks": 0,
+    "empty": true
+  },
+  {
+    "row": 571,
+    "role": "evaluation",
+    "max_rms": 0.008310232311487198,
+    "longest_run_blocks": 1,
+    "empty": true
+  },
+  {
+    "row": 109,
+    "role": "reserved",
+    "max_rms": 0.011524842120707035,
+    "longest_run_blocks": 2,
+    "empty": null
+  },
+  {
+    "row": 613,
+    "role": "reserved",
+    "max_rms": 0.014951111748814583,
+    "longest_run_blocks": 4,
+    "empty": null
+  },
+  {
+    "row": 99,
+    "role": "reserved",
+    "max_rms": 0.0014243721961975098,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 628,
+    "role": "reserved",
+    "max_rms": 0.015659796074032784,
+    "longest_run_blocks": 5,
+    "empty": null
+  },
+  {
+    "row": 531,
+    "role": "reserved",
+    "max_rms": 0.10921487957239151,
+    "longest_run_blocks": 21,
+    "empty": null
+  },
+  {
+    "row": 340,
+    "role": "reserved",
+    "max_rms": 0.00170684396289289,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 634,
+    "role": "reserved",
+    "max_rms": 0.0032491048332303762,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 232,
+    "role": "reserved",
+    "max_rms": 0.0014065074501559138,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 303,
+    "role": "reserved",
+    "max_rms": 0.003107125870883465,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 236,
+    "role": "reserved",
+    "max_rms": 0.0014143066946417093,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 137,
+    "role": "reserved",
+    "max_rms": 0.002395563293248415,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 65,
+    "role": "reserved",
+    "max_rms": 0.15355916321277618,
+    "longest_run_blocks": 23,
+    "empty": null
+  },
+  {
+    "row": 260,
+    "role": "reserved",
+    "max_rms": 0.0034594933968037367,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 415,
+    "role": "reserved",
+    "max_rms": 0.004225987941026688,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 313,
+    "role": "reserved",
+    "max_rms": 0.16063956916332245,
+    "longest_run_blocks": 37,
+    "empty": null
+  },
+  {
+    "row": 460,
+    "role": "reserved",
+    "max_rms": 0.002013195538893342,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 449,
+    "role": "reserved",
+    "max_rms": 0.08923155814409256,
+    "longest_run_blocks": 24,
+    "empty": null
+  },
+  {
+    "row": 275,
+    "role": "reserved",
+    "max_rms": 0.003090331330895424,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 544,
+    "role": "reserved",
+    "max_rms": 0.0029451074078679085,
+    "longest_run_blocks": 0,
+    "empty": null
+  },
+  {
+    "row": 336,
+    "role": "reserved",
+    "max_rms": 0.002089381217956543,
+    "longest_run_blocks": 0,
+    "empty": null
+  }
+]

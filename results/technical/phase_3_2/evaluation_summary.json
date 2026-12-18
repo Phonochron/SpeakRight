@@ -1,0 +1,98 @@
+{
+  "batch": {
+    "n": 24,
+    "words": 519,
+    "substitutions": 37,
+    "deletions": 6,
+    "insertions": 7,
+    "wer": 0.09633911368015415,
+    "empty": 0,
+    "detected": 24,
+    "inference_calls": 24,
+    "rejected_frames": 0,
+    "overloads": 0,
+    "failures": 0,
+    "timing": {
+      "first_partial_s": null,
+      "stop_to_final_s": null,
+      "inference_s": {
+        "n": 24,
+        "median": 2.2498913000017637,
+        "min": 1.2909379999910016,
+        "max": 3.927212900016457
+      }
+    },
+    "probes": []
+  },
+  "rms": {
+    "n": 24,
+    "words": 519,
+    "substitutions": 24,
+    "deletions": 291,
+    "insertions": 4,
+    "wer": 0.6146435452793835,
+    "empty": 12,
+    "detected": 12,
+    "inference_calls": 86,
+    "rejected_frames": 0,
+    "overloads": 0,
+    "failures": 0,
+    "timing": {
+      "first_partial_s": {
+        "n": 11,
+        "median": 1.9510112999996636,
+        "min": 1.7342698000138626,
+        "max": 6.728614400024526
+      },
+      "stop_to_final_s": {
+        "n": 24,
+        "median": 0.00024420001136604697,
+        "min": 0.0001677999971434474,
+        "max": 3.042369900009362
+      },
+      "inference_s": {
+        "n": 24,
+        "median": 1.0583241999993334,
+        "min": 0,
+        "max": 18.68448360002367
+      }
+    },
+    "probes": []
+  },
+  "silero": {
+    "n": 24,
+    "words": 519,
+    "substitutions": 38,
+    "deletions": 6,
+    "insertions": 11,
+    "wer": 0.10597302504816955,
+    "empty": 0,
+    "detected": 24,
+    "inference_calls": 157,
+    "rejected_frames": 0,
+    "overloads": 0,
+    "failures": 0,
+    "timing": {
+      "first_partial_s": {
+        "n": 24,
+        "median": 2.630183549990761,
+        "min": 2.1512687999929767,
+        "max": 6.734110100020189
+      },
+      "stop_to_final_s": {
+        "n": 24,
+        "median": 2.264307049990748,
+        "min": 0.5229019000253174,
+        "max": 4.770742099994095
+      },
+      "inference_s": {
+        "n": 24,
+        "median": 9.685035399990738,
+        "min": 5.54487919996609,
+        "max": 19.11042370001087
+      }
+    },
+    "probes": [],
+    "vad_ms_per_frame": 0.7128166180650427
+  }
+}

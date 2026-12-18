@@ -1,0 +1,109 @@
+{
+  "row": 321,
+  "audio_s": 14.52,
+  "final": "Muhammad was deeply interested in matters beyond his mundane life. He used to frequent a cave that became known as Hira on the mountain of Nor, light, for a constant place. nation.",
+  "events": [
+    {
+      "kind": "partial",
+      "segment": 0,
+      "text": "Muhammad was",
+      "audio_s": 1.0239375,
+      "inference_s": 1.7183647999772802,
+      "backlog": 34
+    },
+    {
+      "kind": "partial",
+      "segment": 0,
+      "text": "Muhammad was deeply interested in matters beyond",
+      "audio_s": 2.7519375,
+      "inference_s": 1.3649332000059076,
+      "backlog": 27
+    },
+    {
+      "kind": "partial",
+      "segment": 0,
+      "text": "Muhammad was deeply interested in matters beyond his mundane life.",
+      "audio_s": 4.5759375,
+      "inference_s": 1.4449658000085037,
+      "backlog": 28
+    },
+    {
+      "kind": "partial",
+      "segment": 0,
+      "text": "Muhammad was deeply interested in matters beyond his mundane life. He used to frequent a cave.",
+      "audio_s": 6.0159375,
+      "inference_s": 1.9065361999964807,
+      "backlog": 38
+    },
+    {
+      "kind": "partial",
+      "segment": 0,
+      "text": "Muhammad was deeply interested in matters beyond his mundane life. He used to frequent a cave that became known as Hira.",
+      "audio_s": 7.9679375,
+      "inference_s": 2.111055599991232,
+      "backlog": 42
+    },
+    {
+      "kind": "partial",
+      "segment": 0,
+      "text": "Muhammad was deeply interested in matters beyond his mundane life. He used to frequent a cave that became known as Hira on the mountain of North.",
+      "audio_s": 10.1119375,
+      "inference_s": 2.477251399977831,
+      "backlog": 49
+    },
+    {
+      "kind": "commit",
+      "segment": 0,
+      "text": "Muhammad was deeply interested in matters beyond his mundane life. He used to frequent a cave that became known as Hira on the mountain of Nor, light, for a constant place.",
+      "audio_s": 12.0,
+      "inference_s": 2.816804800007958,
+      "backlog": 36
+    },
+    {
+      "kind": "commit",
+      "segment": 1,
+      "text": "nation.",
+      "audio_s": 1.2159375,
+      "inference_s": 0.7629861999885179,
+      "backlog": 12
+    },
+    {
+      "kind": "final",
+      "text": "Muhammad was deeply interested in matters beyond his mundane life. He used to frequent a cave that became known as Hira on the mountain of Nor, light, for a constant place. nation."
+    }
+  ],
+  "calls": [
+    {
+      "samples": 16383,
+      "text": "Muhammad was"
+    },
+    {
+      "samples": 44031,
+      "text": "Muhammad was deeply interested in matters beyond"
+    },
+    {
+      "samples": 73215,
+      "text": "Muhammad was deeply interested in matters beyond his mundane life."
+    },
+    {
+      "samples": 96255,
+      "text": "Muhammad was deeply interested in matters beyond his mundane life. He used to frequent a cave."
+    },
+    {
+      "samples": 127487,
+      "text": "Muhammad was deeply interested in matters beyond his mundane life. He used to frequent a cave that became known as Hira."
+    },
+    {
+      "samples": 161791,
+      "text": "Muhammad was deeply interested in matters beyond his mundane life. He used to frequent a cave that became known as Hira on the mountain of North."
+    },
+    {
+      "samples": 192000,
+      "text": "Muhammad was deeply interested in matters beyond his mundane life. He used to frequent a cave that became known as Hira on the mountain of Nor, light, for a constant place."
+    },
+    {
+      "samples": 19455,
+      "text": "nation."
+    }
+  ]
+}

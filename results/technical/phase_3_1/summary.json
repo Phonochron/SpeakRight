@@ -1,0 +1,100 @@
+{
+  "batch": {
+    "n": 24,
+    "words": 539,
+    "substitutions": 28,
+    "deletions": 4,
+    "insertions": 7,
+    "wer": 0.07235621521335807,
+    "empty": 0,
+    "detected": 24,
+    "inference_calls": 24,
+    "rejected_frames": 0,
+    "overloads": 0,
+    "failures": 0,
+    "timing": {
+      "first_partial_s": null,
+      "stop_to_final_s": null,
+      "inference_s": {
+        "n": 24,
+        "median": 2.0668415499967523,
+        "min": 1.4331610999943223,
+        "max": 4.403970700019272
+      }
+    },
+    "variants": [],
+    "controls": []
+  },
+  "0.008": {
+    "n": 24,
+    "words": 539,
+    "substitutions": 4,
+    "deletions": 432,
+    "insertions": 1,
+    "wer": 0.8107606679035251,
+    "empty": 18,
+    "detected": 6,
+    "inference_calls": 39,
+    "rejected_frames": 0,
+    "overloads": 0,
+    "failures": 0,
+    "timing": {
+      "first_partial_s": {
+        "n": 6,
+        "median": 2.701143749989569,
+        "min": 1.9396871000062674,
+        "max": 3.1012200999830384
+      },
+      "stop_to_final_s": {
+        "n": 24,
+        "median": 0.00022944998636376113,
+        "min": 0.00014590000500902534,
+        "max": 5.38200440001674
+      },
+      "inference_s": {
+        "n": 24,
+        "median": 0.0,
+        "min": 0,
+        "max": 18.401487900002394
+      }
+    },
+    "variants": [],
+    "controls": []
+  },
+  "0.001": {
+    "n": 24,
+    "words": 539,
+    "substitutions": 30,
+    "deletions": 87,
+    "insertions": 6,
+    "wer": 0.22820037105751392,
+    "empty": 0,
+    "detected": 24,
+    "inference_calls": 108,
+    "rejected_frames": 0,
+    "overloads": 0,
+    "failures": 0,
+    "timing": {
+      "first_partial_s": {
+        "n": 23,
+        "median": 2.5434296000166796,
+        "min": 2.0212399999727495,
+        "max": 3.5043514000135474
+      },
+      "stop_to_final_s": {
+        "n": 24,
+        "median": 1.767765500000678,
+        "min": 0.00018360000103712082,
+        "max": 5.400006300013047
+      },
+      "inference_s": {
+        "n": 24,
+        "median": 7.6500568999908864,
+        "min": 1.303272899996955,
+        "max": 17.76631289999932
+      }
+    },
+    "variants": [],
+    "controls": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "revision": "d5f215a493cfee7cb1c6cf53fca907904cd02f61",
+  "seed": 6822001,
+  "population": 647,
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "python": "3.12.16",
+  "torch": "2.9.1+cpu",
+  "transformers": "4.57.3",
+  "numpy": "2.5.5",
+  "threads": 8,
+  "model_sha256": "4140a03147e22ab39cec2474b41c3a847dd32df3efa27f4539da11b26f3d69b1",
+  "model_dtype": "torch.float32",
+  "decoding": "English, 3 beams, 225 max new tokens, no repeated trigrams",
+  "incremental": "12 s window, 1 s target, RMS 0.008, onset 0.08 s, pause 0.8 s"
+}

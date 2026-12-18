@@ -1,0 +1,15 @@
+{
+  "source": "public FLEURS, row 0",
+  "replay_input_rate": 16000,
+  "simulated_capture_rate": 44100,
+  "replay_samples": 168960,
+  "processed_samples": 168960,
+  "fresh_state_exact": true,
+  "gates_agree": 330,
+  "compared_frames": 330,
+  "replay_peak": 0.03796595335006714,
+  "processed_peak": 0.03796407952904701,
+  "replay_rms": 0.003723347559571266,
+  "processed_rms": 0.0037233473267406225,
+  "max_probability_delta": 0.003156900405883789
+}

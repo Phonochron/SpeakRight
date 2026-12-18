@@ -1,0 +1,225 @@
+[
+  {
+    "source": "physical_microphone",
+    "duration_s": 10.117215200007195,
+    "partials_s": [],
+    "first_partial_s": null,
+    "intervals_s": [],
+    "stop_to_final_s": 0.2763150999962818,
+    "inference_s": [],
+    "rejected_frames": 0,
+    "peak_blocks": 1,
+    "incomplete": false,
+    "overload": false,
+    "trial": "silence10",
+    "configuration": {
+      "probability": 0.5,
+      "gain": 1.0,
+      "onset": 0.08,
+      "model_sha256": "07b3e9d41c520f59db3ca3f38fb944eb87e641bc3108ba14254f062b3fd9b24a"
+    },
+    "distinct_previews": 0,
+    "final_chars": 0,
+    "clean_start": true,
+    "input_device": "Microphone Array (Realtek(R) Au"
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 30.015711000014562,
+    "partials_s": [
+      8.527142600010848
+    ],
+    "first_partial_s": 8.527142600010848,
+    "intervals_s": [],
+    "stop_to_final_s": 0.24058049998711795,
+    "inference_s": [
+      0.9423659000021871,
+      1.3332785999809857
+    ],
+    "rejected_frames": 0,
+    "peak_blocks": 26,
+    "incomplete": false,
+    "overload": false,
+    "trial": "silence30",
+    "configuration": {
+      "probability": 0.5,
+      "gain": 1.0,
+      "onset": 0.08,
+      "model_sha256": "07b3e9d41c520f59db3ca3f38fb944eb87e641bc3108ba14254f062b3fd9b24a"
+    },
+    "distinct_previews": 1,
+    "final_chars": 16,
+    "clean_start": true,
+    "input_device": "Microphone Array (Realtek(R) Au"
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 15.02104849999887,
+    "partials_s": [],
+    "first_partial_s": null,
+    "intervals_s": [],
+    "stop_to_final_s": 0.2803311000170652,
+    "inference_s": [],
+    "rejected_frames": 0,
+    "peak_blocks": 1,
+    "incomplete": false,
+    "overload": false,
+    "trial": "normal",
+    "configuration": {
+      "probability": 0.5,
+      "gain": 1.0,
+      "onset": 0.08,
+      "model_sha256": "07b3e9d41c520f59db3ca3f38fb944eb87e641bc3108ba14254f062b3fd9b24a"
+    },
+    "distinct_previews": 0,
+    "final_chars": 0,
+    "clean_start": true,
+    "input_device": "Microphone Array (Realtek(R) Au"
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 15.021382799983257,
+    "partials_s": [],
+    "first_partial_s": null,
+    "intervals_s": [],
+    "stop_to_final_s": 0.2950151000113692,
+    "inference_s": [],
+    "rejected_frames": 0,
+    "peak_blocks": 1,
+    "incomplete": false,
+    "overload": false,
+    "trial": "quiet",
+    "configuration": {
+      "probability": 0.5,
+      "gain": 1.0,
+      "onset": 0.08,
+      "model_sha256": "07b3e9d41c520f59db3ca3f38fb944eb87e641bc3108ba14254f062b3fd9b24a"
+    },
+    "distinct_previews": 0,
+    "final_chars": 0,
+    "clean_start": true,
+    "input_device": "Microphone Array (Realtek(R) Au"
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 20.139911300007952,
+    "partials_s": [],
+    "first_partial_s": null,
+    "intervals_s": [],
+    "stop_to_final_s": 0.28465899999719113,
+    "inference_s": [],
+    "rejected_frames": 0,
+    "peak_blocks": 1,
+    "incomplete": false,
+    "overload": false,
+    "trial": "pauses",
+    "configuration": {
+      "probability": 0.5,
+      "gain": 1.0,
+      "onset": 0.08,
+      "model_sha256": "07b3e9d41c520f59db3ca3f38fb944eb87e641bc3108ba14254f062b3fd9b24a"
+    },
+    "distinct_previews": 0,
+    "final_chars": 0,
+    "clean_start": true,
+    "input_device": "Microphone Array (Realtek(R) Au"
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 22.124566999991657,
+    "partials_s": [
+      4.627525499992771,
+      9.247656399995321,
+      10.896133399975952,
+      12.750244099996053
+    ],
+    "first_partial_s": 4.627525499992771,
+    "intervals_s": [
+      4.62013090000255,
+      1.6484769999806304,
+      1.854110700020101
+    ],
+    "stop_to_final_s": 0.27728370000841096,
+    "inference_s": [
+      1.2065298999950755,
+      1.6744013999996241,
+      1.2215110000106506,
+      1.1208563999971375,
+      1.5918748999829404,
+      1.7797498999862,
+      1.7359821999853011
+    ],
+    "rejected_frames": 0,
+    "peak_blocks": 36,
+    "incomplete": false,
+    "overload": false,
+    "trial": "tail",
+    "configuration": {
+      "probability": 0.5,
+      "gain": 1.0,
+      "onset": 0.08,
+      "model_sha256": "07b3e9d41c520f59db3ca3f38fb944eb87e641bc3108ba14254f062b3fd9b24a"
+    },
+    "distinct_previews": 4,
+    "final_chars": 83,
+    "clean_start": true,
+    "input_device": "Microphone Array (Realtek(R) Au"
+  },
+  {
+    "source": "physical_microphone",
+    "duration_s": 36.144907599984435,
+    "partials_s": [
+      6.432852999976603,
+      8.347779799980344,
+      10.321771699993405,
+      12.539220199978445,
+      15.039391600003,
+      18.00557559999288,
+      23.51708900000085,
+      25.889629199984483,
+      29.938392299984116
+    ],
+    "first_partial_s": 6.432852999976603,
+    "intervals_s": [
+      1.914926800003741,
+      1.9739919000130612,
+      2.2174484999850392,
+      2.5001714000245556,
+      2.9661839999898802,
+      5.511513400007971,
+      2.372540199983632,
+      4.048763099999633
+    ],
+    "stop_to_final_s": 0.26626480001141317,
+    "inference_s": [
+      1.2128198000136763,
+      1.1781277999980375,
+      1.3629503000120167,
+      1.7026552000024822,
+      2.1915173000015784,
+      2.443916000018362,
+      2.9219329000043217,
+      3.1247178000048734,
+      1.8346812000090722,
+      2.2841287999763153,
+      2.536781900009373,
+      1.4067040999943856,
+      1.5496573999989778
+    ],
+    "rejected_frames": 0,
+    "peak_blocks": 100,
+    "incomplete": false,
+    "overload": false,
+    "trial": "long",
+    "configuration": {
+      "probability": 0.5,
+      "gain": 1.0,
+      "onset": 0.08,
+      "model_sha256": "07b3e9d41c520f59db3ca3f38fb944eb87e641bc3108ba14254f062b3fd9b24a"
+    },
+    "distinct_previews": 9,
+    "final_chars": 230,
+    "clean_start": true,
+    "input_device": "Microphone Array (Realtek(R) Au"
+  }
+]

@@ -1,0 +1,1 @@
+participant_id,session_id,attempt,device_label,room_condition,t01,t02,t03,t04,t05,t06,live_preview_observed,preview_updated_during_speech,session_cleared,duration_s,first_partial_s,preview_count,stop_to_final_s,empty_final_transcript,rejected_frames,overload,application_error,recognition_issue,metrics_evidence

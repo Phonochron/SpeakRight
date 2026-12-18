@@ -1,0 +1,22 @@
+{
+  "source": "replay",
+  "duration_s": 10.246253299999807,
+  "partials_s": [
+    5.582838300000731
+  ],
+  "first_partial_s": 5.582838300000731,
+  "intervals_s": [],
+  "stop_to_final_s": 1.6838774000007106,
+  "inference_s": [
+    4.5326614000005065,
+    1.3090198999998393,
+    1.3679503999992448,
+    1.0778916999988724,
+    1.357171500001641,
+    1.2452788000009605
+  ],
+  "rejected_frames": 0,
+  "peak_blocks": 95,
+  "incomplete": false,
+  "overload": false
+}

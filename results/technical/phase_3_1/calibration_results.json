@@ -1,0 +1,1044 @@
+{
+  "0.008": {
+    "n": 20,
+    "words": 531,
+    "substitutions": 25,
+    "deletions": 397,
+    "insertions": 7,
+    "wer": 0.807909604519774,
+    "empty": 13,
+    "detected": 7,
+    "inference_calls": 45,
+    "rejected_frames": 0,
+    "overloads": 0,
+    "failures": 0,
+    "timing": {
+      "first_partial_s": {
+        "n": 6,
+        "median": 2.7198086499993224,
+        "min": 1.8417993999901228,
+        "max": 2.9976488000247627
+      },
+      "stop_to_final_s": {
+        "n": 20,
+        "median": 0.0002202500036219135,
+        "min": 0.00016830000095069408,
+        "max": 4.654891899990616
+      },
+      "inference_s": {
+        "n": 20,
+        "median": 0.0,
+        "min": 0,
+        "max": 16.401223700027913
+      }
+    },
+    "variants": [
+      {
+        "sample": "noise20",
+        "setting": 0.008,
+        "reference": "If you want to be close to the action you're going to have to get in early to get a camping site close to the music.",
+        "prediction": "That's a good idea.",
+        "duration_s": 9.24,
+        "frame_s": 0.05,
+        "peak": 0.02941613830626011,
+        "rms_percentiles": [
+          0.0005943075404502452,
+          0.0016372159589082003,
+          0.0060027364641427996,
+          0.011539876461029053
+        ],
+        "longest_above_s": 0.1,
+        "inference_calls": 1,
+        "inference_s": 1.0219869000138715,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00017129999469034374,
+        "rejected_frames": 0,
+        "peak_blocks": 20,
+        "capture_s": 9.240194700018037,
+        "overload": false,
+        "failure": null,
+        "substitutions": 4,
+        "deletions": 22,
+        "insertions": 0,
+        "words": 27,
+        "alignment": [
+          {
+            "type": "substitute",
+            "ref_start_idx": 0,
+            "ref_end_idx": 2,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 2
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 2,
+            "ref_end_idx": 20,
+            "hyp_start_idx": 2,
+            "hyp_end_idx": 2
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 20,
+            "ref_end_idx": 21,
+            "hyp_start_idx": 2,
+            "hyp_end_idx": 3
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 21,
+            "ref_end_idx": 23,
+            "hyp_start_idx": 3,
+            "hyp_end_idx": 5
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 23,
+            "ref_end_idx": 27,
+            "hyp_start_idx": 5,
+            "hyp_end_idx": 5
+          }
+        ]
+      },
+      {
+        "sample": "quiet",
+        "setting": 0.008,
+        "reference": "Finland is a great boating destination. The \"Land of a thousand lakes\" has thousands of islands too, in the lakes and in the coastal archipelagos.",
+        "prediction": "",
+        "duration_s": 9.36,
+        "frame_s": 0.05,
+        "peak": 0.0020771503914147615,
+        "rms_percentiles": [
+          2.021364834945416e-05,
+          0.0001941335722221993,
+          0.00047343512997031226,
+          0.0007312833913601935
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.0001990000018849969,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 9.360412399983034,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 25,
+        "insertions": 0,
+        "words": 25,
+        "alignment": [
+          {
+            "type": "delete",
+            "ref_start_idx": 0,
+            "ref_end_idx": 25,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 0
+          }
+        ]
+      },
+      {
+        "sample": "pause",
+        "setting": 0.008,
+        "reference": "One of the most common methods used to illustrate the importance of socialization is to draw upon the few unfortunate cases of children who were, through neglect, misfortune, or wilful abuse, not socialized by adults while they were growing up.",
+        "prediction": "One of the most common.",
+        "duration_s": 19.0,
+        "frame_s": 0.05,
+        "peak": 0.04604792594909668,
+        "rms_percentiles": [
+          0.0004369330097688362,
+          0.002019253559410572,
+          0.00583371073007584,
+          0.014951111748814583
+        ],
+        "longest_above_s": 0.2,
+        "inference_calls": 2,
+        "inference_s": 1.8699777000001632,
+        "first_partial_s": 2.675031599996146,
+        "preview_count": 1,
+        "intervals_s": [],
+        "stop_to_final_s": 0.0002339000056963414,
+        "rejected_frames": 0,
+        "peak_blocks": 21,
+        "capture_s": 19.000584599998547,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 35,
+        "insertions": 0,
+        "words": 40,
+        "alignment": [
+          {
+            "type": "equal",
+            "ref_start_idx": 0,
+            "ref_end_idx": 5,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 5
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 5,
+            "ref_end_idx": 40,
+            "hyp_start_idx": 5,
+            "hyp_end_idx": 5
+          }
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "sample": "digital",
+        "setting": 0.008,
+        "reference": "",
+        "prediction": "",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.0,
+        "rms_percentiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00022980000358074903,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.0002979999990202,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": []
+      },
+      {
+        "sample": "noise_00015",
+        "setting": 0.008,
+        "reference": "",
+        "prediction": "",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.0006156218005344272,
+        "rms_percentiles": [
+          0.00014511575718643144,
+          0.00015014591917861253,
+          0.0001539131364552304,
+          0.00015797794912941754
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.000172699976246804,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.0006458000279963,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": []
+      },
+      {
+        "sample": "noise_0005",
+        "setting": 0.008,
+        "reference": "",
+        "prediction": "",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.0020520726684480906,
+        "rms_percentiles": [
+          0.0004837192187551409,
+          0.000500486436067149,
+          0.000513043801765889,
+          0.0005265931831672788
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00013639999087899923,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.000350799993612,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": []
+      },
+      {
+        "sample": "noise_0015",
+        "setting": 0.008,
+        "reference": "",
+        "prediction": "",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.006156217772513628,
+        "rms_percentiles": [
+          0.0014511575223878025,
+          0.0015014591626822948,
+          0.0015391313820146025,
+          0.0015797795495018363
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00018179998733103275,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.0003581999917515,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": []
+      }
+    ]
+  },
+  "0.002": {
+    "n": 20,
+    "words": 531,
+    "substitutions": 40,
+    "deletions": 263,
+    "insertions": 4,
+    "wer": 0.5781544256120528,
+    "empty": 6,
+    "detected": 14,
+    "inference_calls": 81,
+    "rejected_frames": 0,
+    "overloads": 0,
+    "failures": 0,
+    "timing": {
+      "first_partial_s": {
+        "n": 13,
+        "median": 2.7453945000015665,
+        "min": 1.8230636999942362,
+        "max": 7.4402711000002455
+      },
+      "stop_to_final_s": {
+        "n": 20,
+        "median": 0.00020739999308716506,
+        "min": 0.00012809998588636518,
+        "max": 5.534365400002571
+      },
+      "inference_s": {
+        "n": 20,
+        "median": 3.4439026000036392,
+        "min": 0,
+        "max": 17.471894599933876
+      }
+    },
+    "variants": [
+      {
+        "sample": "noise20",
+        "setting": 0.002,
+        "reference": "If you want to be close to the action you're going to have to get in early to get a camping site close to the music.",
+        "prediction": "If you want to be close to the action, you have to get in early to get a camping site closer to the music.",
+        "duration_s": 9.24,
+        "frame_s": 0.05,
+        "peak": 0.02941613830626011,
+        "rms_percentiles": [
+          0.0005943075404502452,
+          0.0016372159589082003,
+          0.0060027364641427996,
+          0.011539876461029053
+        ],
+        "longest_above_s": 0.8,
+        "inference_calls": 6,
+        "inference_s": 9.239340200001607,
+        "first_partial_s": 2.665086399996653,
+        "preview_count": 5,
+        "intervals_s": [
+          1.3410236999916378,
+          1.4353774999908637,
+          1.6136118000140414,
+          2.0853186000022106
+        ],
+        "stop_to_final_s": 2.0326546999858692,
+        "rejected_frames": 0,
+        "peak_blocks": 39,
+        "capture_s": 9.240356299997075,
+        "overload": false,
+        "failure": null,
+        "substitutions": 1,
+        "deletions": 3,
+        "insertions": 0,
+        "words": 27,
+        "alignment": [
+          {
+            "type": "equal",
+            "ref_start_idx": 0,
+            "ref_end_idx": 10,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 10
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 10,
+            "ref_end_idx": 13,
+            "hyp_start_idx": 10,
+            "hyp_end_idx": 10
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 13,
+            "ref_end_idx": 23,
+            "hyp_start_idx": 10,
+            "hyp_end_idx": 20
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 23,
+            "ref_end_idx": 24,
+            "hyp_start_idx": 20,
+            "hyp_end_idx": 21
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 24,
+            "ref_end_idx": 27,
+            "hyp_start_idx": 21,
+            "hyp_end_idx": 24
+          }
+        ]
+      },
+      {
+        "sample": "quiet",
+        "setting": 0.002,
+        "reference": "Finland is a great boating destination. The \"Land of a thousand lakes\" has thousands of islands too, in the lakes and in the coastal archipelagos.",
+        "prediction": "",
+        "duration_s": 9.36,
+        "frame_s": 0.05,
+        "peak": 0.0020771503914147615,
+        "rms_percentiles": [
+          2.021364834945416e-05,
+          0.0001941335722221993,
+          0.00047343512997031226,
+          0.0007312833913601935
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.0001689000055193901,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 9.36065950000193,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 25,
+        "insertions": 0,
+        "words": 25,
+        "alignment": [
+          {
+            "type": "delete",
+            "ref_start_idx": 0,
+            "ref_end_idx": 25,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 0
+          }
+        ]
+      },
+      {
+        "sample": "pause",
+        "setting": 0.002,
+        "reference": "One of the most common methods used to illustrate the importance of socialization is to draw upon the few unfortunate cases of children who were, through neglect, misfortune, or wilful abuse, not socialized by adults while they were growing up.",
+        "prediction": "One of the most common methods used to illustrate the importance of socialization is to draw upon the few unfortunate cases Children who were through neglect, misfortune, or willful abuse not socialized by adults while they were growing up.",
+        "duration_s": 19.0,
+        "frame_s": 0.05,
+        "peak": 0.04604792594909668,
+        "rms_percentiles": [
+          0.0004369330097688362,
+          0.002019253559410572,
+          0.00583371073007584,
+          0.014951111748814583
+        ],
+        "longest_above_s": 0.55,
+        "inference_calls": 11,
+        "inference_s": 17.21806219991413,
+        "first_partial_s": 2.7660834999987856,
+        "preview_count": 9,
+        "intervals_s": [
+          1.1756688999885228,
+          1.3031163999985438,
+          1.4855434000201058,
+          1.6990706999786198,
+          2.0426609000132885,
+          3.219088699988788,
+          1.4767379999975674,
+          1.742136600019876
+        ],
+        "stop_to_final_s": 0.5013011999835726,
+        "rejected_frames": 0,
+        "peak_blocks": 52,
+        "capture_s": 19.000321200001054,
+        "overload": false,
+        "failure": null,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0,
+        "words": 40,
+        "alignment": [
+          {
+            "type": "equal",
+            "ref_start_idx": 0,
+            "ref_end_idx": 21,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 21
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 21,
+            "ref_end_idx": 22,
+            "hyp_start_idx": 21,
+            "hyp_end_idx": 21
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 22,
+            "ref_end_idx": 29,
+            "hyp_start_idx": 21,
+            "hyp_end_idx": 28
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 29,
+            "ref_end_idx": 30,
+            "hyp_start_idx": 28,
+            "hyp_end_idx": 29
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 30,
+            "ref_end_idx": 40,
+            "hyp_start_idx": 29,
+            "hyp_end_idx": 39
+          }
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "sample": "digital",
+        "setting": 0.002,
+        "reference": "",
+        "prediction": "",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.0,
+        "rms_percentiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.0002646999782882631,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.0005961999995634,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": []
+      },
+      {
+        "sample": "noise_00015",
+        "setting": 0.002,
+        "reference": "",
+        "prediction": "",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.0006156218005344272,
+        "rms_percentiles": [
+          0.00014511575718643144,
+          0.00015014591917861253,
+          0.0001539131364552304,
+          0.00015797794912941754
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00018050000653602183,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.0003356999950483,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": []
+      },
+      {
+        "sample": "noise_0005",
+        "setting": 0.002,
+        "reference": "",
+        "prediction": "",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.0020520726684480906,
+        "rms_percentiles": [
+          0.0004837192187551409,
+          0.000500486436067149,
+          0.000513043801765889,
+          0.0005265931831672788
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.0001894999877549708,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.0001787999935914,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": []
+      },
+      {
+        "sample": "noise_0015",
+        "setting": 0.002,
+        "reference": "",
+        "prediction": "",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.006156217772513628,
+        "rms_percentiles": [
+          0.0014511575223878025,
+          0.0015014591626822948,
+          0.0015391313820146025,
+          0.0015797795495018363
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00016999998479150236,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.0003777999954764,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": []
+      }
+    ]
+  },
+  "0.001": {
+    "n": 20,
+    "words": 531,
+    "substitutions": 50,
+    "deletions": 33,
+    "insertions": 12,
+    "wer": 0.17890772128060264,
+    "empty": 0,
+    "detected": 20,
+    "inference_calls": 133,
+    "rejected_frames": 0,
+    "overloads": 0,
+    "failures": 0,
+    "timing": {
+      "first_partial_s": {
+        "n": 20,
+        "median": 2.7162829999870155,
+        "min": 1.8130554000090342,
+        "max": 5.766268500010483
+      },
+      "stop_to_final_s": {
+        "n": 20,
+        "median": 1.4584799500153167,
+        "min": 0.0001500000071246177,
+        "max": 3.9397983999806456
+      },
+      "inference_s": {
+        "n": 20,
+        "median": 9.697371499962173,
+        "min": 3.252844800008461,
+        "max": 22.400383000000147
+      }
+    },
+    "variants": [
+      {
+        "sample": "noise20",
+        "setting": 0.001,
+        "reference": "If you want to be close to the action you're going to have to get in early to get a camping site close to the music.",
+        "prediction": "If you want to be close to the action, you have to get in early to get a camping site closer to the music.",
+        "duration_s": 9.24,
+        "frame_s": 0.05,
+        "peak": 0.02941613830626011,
+        "rms_percentiles": [
+          0.0005943075404502452,
+          0.0016372159589082003,
+          0.0060027364641427996,
+          0.011539876461029053
+        ],
+        "longest_above_s": 0.8500000000000001,
+        "inference_calls": 6,
+        "inference_s": 9.266495199990459,
+        "first_partial_s": 2.6601419000071473,
+        "preview_count": 5,
+        "intervals_s": [
+          1.3751245999883395,
+          1.4464468999940436,
+          1.6121741000097245,
+          2.031034300016472
+        ],
+        "stop_to_final_s": 2.0259246999921743,
+        "rejected_frames": 0,
+        "peak_blocks": 39,
+        "capture_s": 9.240940999996383,
+        "overload": false,
+        "failure": null,
+        "substitutions": 1,
+        "deletions": 3,
+        "insertions": 0,
+        "words": 27,
+        "alignment": [
+          {
+            "type": "equal",
+            "ref_start_idx": 0,
+            "ref_end_idx": 10,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 10
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 10,
+            "ref_end_idx": 13,
+            "hyp_start_idx": 10,
+            "hyp_end_idx": 10
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 13,
+            "ref_end_idx": 23,
+            "hyp_start_idx": 10,
+            "hyp_end_idx": 20
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 23,
+            "ref_end_idx": 24,
+            "hyp_start_idx": 20,
+            "hyp_end_idx": 21
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 24,
+            "ref_end_idx": 27,
+            "hyp_start_idx": 21,
+            "hyp_end_idx": 24
+          }
+        ]
+      },
+      {
+        "sample": "quiet",
+        "setting": 0.001,
+        "reference": "Finland is a great boating destination. The \"Land of a thousand lakes\" has thousands of islands too, in the lakes and in the coastal archipelagos.",
+        "prediction": "",
+        "duration_s": 9.36,
+        "frame_s": 0.05,
+        "peak": 0.0020771503914147615,
+        "rms_percentiles": [
+          2.021364834945416e-05,
+          0.0001941335722221993,
+          0.00047343512997031226,
+          0.0007312833913601935
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00017189999925903976,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 9.361249800014775,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 25,
+        "insertions": 0,
+        "words": 25,
+        "alignment": [
+          {
+            "type": "delete",
+            "ref_start_idx": 0,
+            "ref_end_idx": 25,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 0
+          }
+        ]
+      },
+      {
+        "sample": "pause",
+        "setting": 0.001,
+        "reference": "One of the most common methods used to illustrate the importance of socialization is to draw upon the few unfortunate cases of children who were, through neglect, misfortune, or wilful abuse, not socialized by adults while they were growing up.",
+        "prediction": "One of the most common methods used to illustrate the importance of socialization is to draw upon the few unfortunate cases Children who were through neglect, misfortune, or willful abuse not socialized by adults while they were growing up.",
+        "duration_s": 19.0,
+        "frame_s": 0.05,
+        "peak": 0.04604792594909668,
+        "rms_percentiles": [
+          0.0004369330097688362,
+          0.002019253559410572,
+          0.00583371073007584,
+          0.014951111748814583
+        ],
+        "longest_above_s": 1.8,
+        "inference_calls": 12,
+        "inference_s": 18.698688099946594,
+        "first_partial_s": 2.668905200000154,
+        "preview_count": 10,
+        "intervals_s": [
+          1.1750424000201747,
+          1.2716926999855787,
+          1.4430998000025284,
+          1.702896500006318,
+          1.9677079999819398,
+          3.032533500023419,
+          1.3143170999828726,
+          1.631402099999832,
+          2.1206758999906015
+        ],
+        "stop_to_final_s": 1.7028645999962464,
+        "rejected_frames": 0,
+        "peak_blocks": 47,
+        "capture_s": 19.00142370001413,
+        "overload": false,
+        "failure": null,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0,
+        "words": 40,
+        "alignment": [
+          {
+            "type": "equal",
+            "ref_start_idx": 0,
+            "ref_end_idx": 21,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 21
+          },
+          {
+            "type": "delete",
+            "ref_start_idx": 21,
+            "ref_end_idx": 22,
+            "hyp_start_idx": 21,
+            "hyp_end_idx": 21
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 22,
+            "ref_end_idx": 29,
+            "hyp_start_idx": 21,
+            "hyp_end_idx": 28
+          },
+          {
+            "type": "substitute",
+            "ref_start_idx": 29,
+            "ref_end_idx": 30,
+            "hyp_start_idx": 28,
+            "hyp_end_idx": 29
+          },
+          {
+            "type": "equal",
+            "ref_start_idx": 30,
+            "ref_end_idx": 40,
+            "hyp_start_idx": 29,
+            "hyp_end_idx": 39
+          }
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "sample": "digital",
+        "setting": 0.001,
+        "reference": "",
+        "prediction": "",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.0,
+        "rms_percentiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00014290001126937568,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.0004475000023376,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": []
+      },
+      {
+        "sample": "noise_00015",
+        "setting": 0.001,
+        "reference": "",
+        "prediction": "",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.0006156218005344272,
+        "rms_percentiles": [
+          0.00014511575718643144,
+          0.00015014591917861253,
+          0.0001539131364552304,
+          0.00015797794912941754
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.000232299993513152,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.00122880001436,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": []
+      },
+      {
+        "sample": "noise_0005",
+        "setting": 0.001,
+        "reference": "",
+        "prediction": "",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.0020520726684480906,
+        "rms_percentiles": [
+          0.0004837192187551409,
+          0.000500486436067149,
+          0.000513043801765889,
+          0.0005265931831672788
+        ],
+        "longest_above_s": 0.0,
+        "inference_calls": 0,
+        "inference_s": 0,
+        "first_partial_s": null,
+        "preview_count": 0,
+        "intervals_s": [],
+        "stop_to_final_s": 0.00014119999832473695,
+        "rejected_frames": 0,
+        "peak_blocks": 1,
+        "capture_s": 2.0002540000132285,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "words": 0,
+        "alignment": []
+      },
+      {
+        "sample": "noise_0015",
+        "setting": 0.001,
+        "reference": "",
+        "prediction": "Thank you.",
+        "duration_s": 2.0,
+        "frame_s": 0.05,
+        "peak": 0.006156217772513628,
+        "rms_percentiles": [
+          0.0014511575223878025,
+          0.0015014591626822948,
+          0.0015391313820146025,
+          0.0015797795495018363
+        ],
+        "longest_above_s": 2.0,
+        "inference_calls": 2,
+        "inference_s": 1.8721470999880694,
+        "first_partial_s": 1.9222360999847297,
+        "preview_count": 1,
+        "intervals_s": [],
+        "stop_to_final_s": 0.9513218000065535,
+        "rejected_frames": 0,
+        "peak_blocks": 18,
+        "capture_s": 2.0005913999921177,
+        "overload": false,
+        "failure": null,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 2,
+        "words": 0,
+        "alignment": [
+          {
+            "type": "insert",
+            "ref_start_idx": 0,
+            "ref_end_idx": 0,
+            "hyp_start_idx": 0,
+            "hyp_end_idx": 2
+          }
+        ]
+      }
+    ]
+  }
+}
