@@ -1,0 +1,641 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "public_replay": [
+    {
+      "row": 361,
+      "method": "RMS",
+      "reference": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+      "prediction": "",
+      "substitutions": 0,
+      "deletions": 16,
+      "insertions": 0,
+      "words": 16,
+      "alignment": [
+        {
+          "type": "delete",
+          "ref_start_idx": 0,
+          "ref_end_idx": 16,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 0
+        }
+      ],
+      "inference_calls": 0,
+      "inference_s": 0,
+      "first_partial_s": null,
+      "preview_count": 0,
+      "intervals_s": [],
+      "stop_to_final_s": 0.00023740000324323773,
+      "rejected_frames": 0,
+      "peak_blocks": 1,
+      "capture_s": 5.040749599982519,
+      "overload": false,
+      "failure": null
+    },
+    {
+      "row": 361,
+      "method": "Silero",
+      "reference": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+      "prediction": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "words": 16,
+      "alignment": [
+        {
+          "type": "equal",
+          "ref_start_idx": 0,
+          "ref_end_idx": 16,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 16
+        }
+      ],
+      "inference_calls": 3,
+      "inference_s": 5.056483699940145,
+      "first_partial_s": 3.0452079999959096,
+      "preview_count": 2,
+      "intervals_s": [
+        1.7994415999855846
+      ],
+      "stop_to_final_s": 1.6624707999872044,
+      "rejected_frames": 0,
+      "peak_blocks": 35,
+      "capture_s": 5.040407299995422,
+      "overload": false,
+      "failure": null
+    },
+    {
+      "row": 646,
+      "method": "RMS",
+      "reference": "If you want to be close to the action you're going to have to get in early to get a camping site close to the music.",
+      "prediction": "",
+      "substitutions": 0,
+      "deletions": 27,
+      "insertions": 0,
+      "words": 27,
+      "alignment": [
+        {
+          "type": "delete",
+          "ref_start_idx": 0,
+          "ref_end_idx": 27,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 0
+        }
+      ],
+      "inference_calls": 0,
+      "inference_s": 0,
+      "first_partial_s": null,
+      "preview_count": 0,
+      "intervals_s": [],
+      "stop_to_final_s": 0.0001865000231191516,
+      "rejected_frames": 0,
+      "peak_blocks": 1,
+      "capture_s": 7.20046680001542,
+      "overload": false,
+      "failure": null
+    },
+    {
+      "row": 646,
+      "method": "Silero",
+      "reference": "If you want to be close to the action you're going to have to get in early to get a camping site close to the music.",
+      "prediction": "If you want to be close to the action, you're going to have to get in early to get a camping site close to music.",
+      "substitutions": 0,
+      "deletions": 1,
+      "insertions": 0,
+      "words": 27,
+      "alignment": [
+        {
+          "type": "equal",
+          "ref_start_idx": 0,
+          "ref_end_idx": 25,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 25
+        },
+        {
+          "type": "delete",
+          "ref_start_idx": 25,
+          "ref_end_idx": 26,
+          "hyp_start_idx": 25,
+          "hyp_end_idx": 25
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 26,
+          "ref_end_idx": 27,
+          "hyp_start_idx": 25,
+          "hyp_end_idx": 26
+        }
+      ],
+      "inference_calls": 5,
+      "inference_s": 9.355427399976179,
+      "first_partial_s": 2.78341500001261,
+      "preview_count": 3,
+      "intervals_s": [
+        1.4838269000174478,
+        1.8848158000037074
+      ],
+      "stop_to_final_s": 3.695780600013677,
+      "rejected_frames": 0,
+      "peak_blocks": 37,
+      "capture_s": 7.201006999996025,
+      "overload": false,
+      "failure": null
+    },
+    {
+      "row": 242,
+      "method": "RMS",
+      "reference": "There are still many men and women alive who survived their time here, and many more who had loved ones who were murdered or worked to death there, Jews and non-Jews alike.",
+      "prediction": "There are so many men and women alive who survive their time here, and many more who had lug ones who were murdered or worked to death to their Jews or non-Jews alike.",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 1,
+      "words": 33,
+      "alignment": [
+        {
+          "type": "equal",
+          "ref_start_idx": 0,
+          "ref_end_idx": 2,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 2
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 2,
+          "ref_end_idx": 3,
+          "hyp_start_idx": 2,
+          "hyp_end_idx": 3
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 3,
+          "ref_end_idx": 9,
+          "hyp_start_idx": 3,
+          "hyp_end_idx": 9
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 9,
+          "ref_end_idx": 10,
+          "hyp_start_idx": 9,
+          "hyp_end_idx": 10
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 10,
+          "ref_end_idx": 18,
+          "hyp_start_idx": 10,
+          "hyp_end_idx": 18
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 18,
+          "ref_end_idx": 19,
+          "hyp_start_idx": 18,
+          "hyp_end_idx": 19
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 19,
+          "ref_end_idx": 27,
+          "hyp_start_idx": 19,
+          "hyp_end_idx": 27
+        },
+        {
+          "type": "insert",
+          "ref_start_idx": 27,
+          "ref_end_idx": 27,
+          "hyp_start_idx": 27,
+          "hyp_end_idx": 28
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 27,
+          "ref_end_idx": 28,
+          "hyp_start_idx": 28,
+          "hyp_end_idx": 29
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 28,
+          "ref_end_idx": 29,
+          "hyp_start_idx": 29,
+          "hyp_end_idx": 30
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 29,
+          "ref_end_idx": 30,
+          "hyp_start_idx": 30,
+          "hyp_end_idx": 31
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 30,
+          "ref_end_idx": 33,
+          "hyp_start_idx": 31,
+          "hyp_end_idx": 34
+        }
+      ],
+      "inference_calls": 7,
+      "inference_s": 13.950735499965958,
+      "first_partial_s": 2.7802800000063144,
+      "preview_count": 6,
+      "intervals_s": [
+        1.456653700035531,
+        1.394031499978155,
+        1.734313299995847,
+        2.4835338999982923,
+        2.6047788999858312
+      ],
+      "stop_to_final_s": 0.0002093000221066177,
+      "rejected_frames": 0,
+      "peak_blocks": 70,
+      "capture_s": 17.700485899986234,
+      "overload": false,
+      "failure": null
+    },
+    {
+      "row": 242,
+      "method": "Silero",
+      "reference": "There are still many men and women alive who survived their time here, and many more who had loved ones who were murdered or worked to death there, Jews and non-Jews alike.",
+      "prediction": "There are so many men and women alive who survive their time here, and many more who had loved ones who were murdered or worked to death to their Jews or non-Jews alike.",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 1,
+      "words": 33,
+      "alignment": [
+        {
+          "type": "equal",
+          "ref_start_idx": 0,
+          "ref_end_idx": 2,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 2
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 2,
+          "ref_end_idx": 3,
+          "hyp_start_idx": 2,
+          "hyp_end_idx": 3
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 3,
+          "ref_end_idx": 9,
+          "hyp_start_idx": 3,
+          "hyp_end_idx": 9
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 9,
+          "ref_end_idx": 10,
+          "hyp_start_idx": 9,
+          "hyp_end_idx": 10
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 10,
+          "ref_end_idx": 27,
+          "hyp_start_idx": 10,
+          "hyp_end_idx": 27
+        },
+        {
+          "type": "insert",
+          "ref_start_idx": 27,
+          "ref_end_idx": 27,
+          "hyp_start_idx": 27,
+          "hyp_end_idx": 28
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 27,
+          "ref_end_idx": 28,
+          "hyp_start_idx": 28,
+          "hyp_end_idx": 29
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 28,
+          "ref_end_idx": 29,
+          "hyp_start_idx": 29,
+          "hyp_end_idx": 30
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 29,
+          "ref_end_idx": 30,
+          "hyp_start_idx": 30,
+          "hyp_end_idx": 31
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 30,
+          "ref_end_idx": 33,
+          "hyp_start_idx": 31,
+          "hyp_end_idx": 34
+        }
+      ],
+      "inference_calls": 7,
+      "inference_s": 13.64382800005842,
+      "first_partial_s": 3.0524967999663204,
+      "preview_count": 6,
+      "intervals_s": [
+        1.4184518000110984,
+        1.5508461000281386,
+        1.8690576999797486,
+        2.1910728000220843,
+        2.6416414999985136
+      ],
+      "stop_to_final_s": 0.00208020000718534,
+      "rejected_frames": 0,
+      "peak_blocks": 61,
+      "capture_s": 17.700318599992897,
+      "overload": false,
+      "failure": null
+    }
+  ],
+  "synthetic_checks": [
+    {
+      "snr_db": null,
+      "mode": "no_hints",
+      "reference": "A hedgehog hides in the hedgerow. Today I will explain how to protect its habitat.",
+      "prediction": "a hedgehog hides in the hedge row. Today I will explain how to protect its habitat.",
+      "hedgehog_recognized": true,
+      "decode_s": 1.832939299987629,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 1,
+      "words": 15,
+      "alignment": [
+        {
+          "type": "equal",
+          "ref_start_idx": 0,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 5
+        },
+        {
+          "type": "insert",
+          "ref_start_idx": 5,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 5,
+          "hyp_end_idx": 6
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 5,
+          "ref_end_idx": 6,
+          "hyp_start_idx": 6,
+          "hyp_end_idx": 7
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 6,
+          "ref_end_idx": 15,
+          "hyp_start_idx": 7,
+          "hyp_end_idx": 16
+        }
+      ]
+    },
+    {
+      "snr_db": null,
+      "mode": "hints",
+      "reference": "A hedgehog hides in the hedgerow. Today I will explain how to protect its habitat.",
+      "prediction": "A hedgehog hides in the hedge row. Today I will explain how to protect its habitat.",
+      "hedgehog_recognized": true,
+      "decode_s": 1.8831435000174679,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 1,
+      "words": 15,
+      "alignment": [
+        {
+          "type": "equal",
+          "ref_start_idx": 0,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 5
+        },
+        {
+          "type": "insert",
+          "ref_start_idx": 5,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 5,
+          "hyp_end_idx": 6
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 5,
+          "ref_end_idx": 6,
+          "hyp_start_idx": 6,
+          "hyp_end_idx": 7
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 6,
+          "ref_end_idx": 15,
+          "hyp_start_idx": 7,
+          "hyp_end_idx": 16
+        }
+      ]
+    },
+    {
+      "snr_db": 12,
+      "mode": "no_hints",
+      "reference": "A hedgehog hides in the hedgerow. Today I will explain how to protect its habitat.",
+      "prediction": "A hedgehog hides in the hedge row. Today I will explain how to protect its habitat.",
+      "hedgehog_recognized": true,
+      "decode_s": 1.764001699979417,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 1,
+      "words": 15,
+      "alignment": [
+        {
+          "type": "equal",
+          "ref_start_idx": 0,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 5
+        },
+        {
+          "type": "insert",
+          "ref_start_idx": 5,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 5,
+          "hyp_end_idx": 6
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 5,
+          "ref_end_idx": 6,
+          "hyp_start_idx": 6,
+          "hyp_end_idx": 7
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 6,
+          "ref_end_idx": 15,
+          "hyp_start_idx": 7,
+          "hyp_end_idx": 16
+        }
+      ]
+    },
+    {
+      "snr_db": 12,
+      "mode": "hints",
+      "reference": "A hedgehog hides in the hedgerow. Today I will explain how to protect its habitat.",
+      "prediction": "A hedgehog hides in the hedge row. Today I will explain how to protect its habitat.",
+      "hedgehog_recognized": true,
+      "decode_s": 1.9464903999469243,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 1,
+      "words": 15,
+      "alignment": [
+        {
+          "type": "equal",
+          "ref_start_idx": 0,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 5
+        },
+        {
+          "type": "insert",
+          "ref_start_idx": 5,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 5,
+          "hyp_end_idx": 6
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 5,
+          "ref_end_idx": 6,
+          "hyp_start_idx": 6,
+          "hyp_end_idx": 7
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 6,
+          "ref_end_idx": 15,
+          "hyp_start_idx": 7,
+          "hyp_end_idx": 16
+        }
+      ]
+    },
+    {
+      "snr_db": 5,
+      "mode": "no_hints",
+      "reference": "A hedgehog hides in the hedgerow. Today I will explain how to protect its habitat.",
+      "prediction": "A hedgehog hides in the hedge row. Today I will explain how to protect its habitat.",
+      "hedgehog_recognized": true,
+      "decode_s": 2.3571424999972805,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 1,
+      "words": 15,
+      "alignment": [
+        {
+          "type": "equal",
+          "ref_start_idx": 0,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 5
+        },
+        {
+          "type": "insert",
+          "ref_start_idx": 5,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 5,
+          "hyp_end_idx": 6
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 5,
+          "ref_end_idx": 6,
+          "hyp_start_idx": 6,
+          "hyp_end_idx": 7
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 6,
+          "ref_end_idx": 15,
+          "hyp_start_idx": 7,
+          "hyp_end_idx": 16
+        }
+      ]
+    },
+    {
+      "snr_db": 5,
+      "mode": "hints",
+      "reference": "A hedgehog hides in the hedgerow. Today I will explain how to protect its habitat.",
+      "prediction": "A hedgehog hides in the hedge row. Today I will explain how to protect its habitat.",
+      "hedgehog_recognized": true,
+      "decode_s": 1.8343773999949917,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 1,
+      "words": 15,
+      "alignment": [
+        {
+          "type": "equal",
+          "ref_start_idx": 0,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 0,
+          "hyp_end_idx": 5
+        },
+        {
+          "type": "insert",
+          "ref_start_idx": 5,
+          "ref_end_idx": 5,
+          "hyp_start_idx": 5,
+          "hyp_end_idx": 6
+        },
+        {
+          "type": "substitute",
+          "ref_start_idx": 5,
+          "ref_end_idx": 6,
+          "hyp_start_idx": 6,
+          "hyp_end_idx": 7
+        },
+        {
+          "type": "equal",
+          "ref_start_idx": 6,
+          "ref_end_idx": 15,
+          "hyp_start_idx": 7,
+          "hyp_end_idx": 16
+        }
+      ]
+    }
+  ],
+  "synthetic_incremental": {
+    "prediction": "A hedgehog hides in the hedge row. Today I will explain how to protect its habitat.",
+    "inference_calls": 5,
+    "inference_s": 6.153778599982616,
+    "first_partial_s": 2.0907635999610648,
+    "preview_count": 2,
+    "intervals_s": [
+      2.7484541999874637
+    ],
+    "stop_to_final_s": 1.6984629999496974,
+    "rejected_frames": 0,
+    "peak_blocks": 24,
+    "capture_s": 6.025127300003078,
+    "overload": false,
+    "failure": null,
+    "hedgehog_recognized": true
+  },
+  "synthetic_silence": {
+    "prediction": "",
+    "inference_calls": 0,
+    "inference_s": 0,
+    "first_partial_s": null,
+    "preview_count": 0,
+    "intervals_s": [],
+    "stop_to_final_s": 0.0018070999649353325,
+    "rejected_frames": 0,
+    "peak_blocks": 1,
+    "capture_s": 3.0005905000143684,
+    "overload": false,
+    "failure": null
+  }
+}

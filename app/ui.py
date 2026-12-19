@@ -142,7 +142,7 @@ def row(parent, **options):
     return frame
 
 
-def build(app):
+def build(app, extra=None):
     root = app.root
     root.configure(bg=BG)
 
@@ -225,8 +225,12 @@ def build(app):
     app.hint.configure(justify="left", wraplength=355)
     app.text.bind("<Configure>", lambda e: app.hint.configure(wraplength=max(1, e.width-10)))
     tk.Frame(paper, bg=LINE, height=1).pack(fill="x", pady=13)
-    label(paper, "Live preview", 11, "#aa3115", True).pack(anchor="w", pady=(0, 8))
+    app.preview_label = label(paper, "Live preview", 11, "#aa3115", True)
+    app.preview_label.pack(anchor="w", pady=(0, 8))
     app.preview = text_area(paper, 3, SOFT, False)
+
+    if extra is not None:
+        extra(header, left, paper, tools)
 
     # Store original logical measurements to avoid rounding drift on monitor changes.
     padding = []

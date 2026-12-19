@@ -2,6 +2,21 @@
 
 Model ASR bahasa Inggris hasil fine-tuning FLEURS en_us, Trial 51 epoch 2.
 Folder model/ memuat checkpoint original Hugging Face Transformers beserta processor dan tokenizer.
+
+## SpeakRight Studio
+
+Run the rehearsal workspace from the project root:
+
+```powershell
+.\.venv\Scripts\python.exe -m app.studio
+```
+
+Use **Practice setup** to add a script and optional vocabulary hints. Select your microphone, start recording, and wait for **Listening**. Press **Ctrl+Enter** to start or stop a take. The signal strip follows recent microphone input. **Review** opens the script comparison, transcript editor and text export. A new take clears the previous transcript, so export it first if you need it.
+
+Studio uses Silero for speech detection by default and offers RMS compatibility. Vocabulary hints guide Whisper and can influence uncertain output. Review lets you correct mistakes while preserving the original result for comparison. The application processes audio locally and saves no audio. Studio saves timing metadata in `.studio-local/` and exports text only when you choose a file.
+
+See the [Studio verification report](docs/reports/studio_rehearsal_validation.md). The original study snapshot is commit `637926b` and uses the desktop command below.
+
 ## SpeakRight desktop
 
 From the project root after setup, run `.venv\Scripts\python.exe -m app.main`. Select a microphone and choose Start recording. Wait for LISTENING before speaking English. The live preview can change. Stop completes the transcript. Copy copies committed text. Starting again clears the previous session.

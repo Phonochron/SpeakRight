@@ -55,7 +55,8 @@ def run_session(open_source, device, send, stop):
                 rms = float(np.sqrt(np.mean(data ** 2)))
                 if block.dtype == np.int16:
                     rms /= 32768
-                send(dict(kind="level", value=min(1., (rms * 5) ** .5)))
+                peak = float(np.max(np.abs(data))) / (32768 if block.dtype == np.int16 else 1)
+                send(dict(kind="level", value=min(1., (rms * 5) ** .5), rms=rms, peak=peak))
         if session.error:
             send(dict(kind="error", text=session.error))
         session.stop()
@@ -76,7 +77,7 @@ class App:
         self.controller = None
         self.copy_timer = None
         root.title("SpeakRight")
-        ui.build(self)
+        self.build_interface()
         self.inputs = {}
         self.clear()
         try:
@@ -91,6 +92,9 @@ class App:
             self.message.configure(text=str(exc))
         root.protocol("WM_DELETE_WINDOW", self.close)
         root.after(30, self.poll)
+
+    def build_interface(self):
+        ui.build(self)
 
     def show(self, state, detail=""):
         self.state = state
@@ -241,10 +245,12 @@ class App:
             if self.started is not None:
                 self.save(event)
 
+    def measurement_context(self):
+        return {"source": "microphone" if self.source is microphone else "replay"}
+
     def save(self, event):
         end = self.stopped or perf_counter()
-        metrics = dict(source="microphone" if self.source is microphone else "replay",
-                       duration_s=end-self.started, partials_s=self.partials,
+        metrics = dict(**self.measurement_context(), duration_s=end-self.started, partials_s=self.partials,
                        first_partial_s=self.partials[0] if self.partials else None,
                        intervals_s=[b-a for a, b in zip(self.partials, self.partials[1:])],
                        stop_to_final_s=self.final_at-self.stopped if self.final_at and self.stopped else None,

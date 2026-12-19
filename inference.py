@@ -23,7 +23,7 @@ model.generation_config.task = "transcribe"
 
 
 @torch.inference_mode()
-def transcribe(audio, sample_rate=16000):
+def transcribe(audio, sample_rate=16000, *, prompt_ids=None):
     # - Input mono float32 dengan amplitudo antara -1 dan 1
     wave = np.asarray(audio, dtype=np.float32)
     if sample_rate != 16000 or wave.ndim != 1 or not 0 < wave.size <= 480000:
@@ -35,12 +35,14 @@ def transcribe(audio, sample_rate=16000):
         return_attention_mask=True, device="cpu",
     )
     # - Konfigurasi decoding yang digunakan pada testing
+    context = {} if prompt_ids is None else {"prompt_ids": prompt_ids}
     tokens = model.generate(
         input_features=features.input_features,
         attention_mask=features.attention_mask,
         language="en", task="transcribe", return_timestamps=False,
         num_beams=3, do_sample=False, max_new_tokens=225,
         use_cache=True, no_repeat_ngram_size=3,
+        **context,
     )
     return processor.tokenizer.batch_decode(tokens, skip_special_tokens=True)[0].strip()
 

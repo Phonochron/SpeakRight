@@ -8,6 +8,8 @@ Verified against the local `Form Submit Final Project COMP6822001.docx`. Section
 
 ## Target group and frozen build
 
+Use the original study snapshot at commit `637926b` for Phase 4. SpeakRight Studio is a separate development workspace. Its features and Silero setting are outside this protocol.
+
 The requester confirmed university students who rehearse English presentations as the study audience and clarified that participants are available. Check each recruited user's relevant rehearsal need before recording eligibility. Each participant is assigned a code rather than identified by name. Earlier developer microphone sessions and public dataset clips are technical evidence and are excluded from the participant count.
 
 The normal entry point is `.venv\Scripts\python.exe -m app.main`. Source inspection confirms local Whisper Base FP32, RMS 0.008 and onset 80 ms. Silero is experimental and is not selected by this entry point. The latest [regression log](../../results/technical/phase_3_2/closure_regression_tests.txt) has 35 passing tests. This preparation made no application changes and did not rerun the suite.

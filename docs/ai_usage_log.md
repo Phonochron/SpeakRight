@@ -25,4 +25,6 @@
 
 | 14 | OpenAI Codex | Phase 4 preparation | Read the official form, verify the default configuration and prepare data collection | Protocol, questionnaire, blank templates, and study report | Requester confirmed the target audience and clarified that participants are available | No participant sessions, responses or outcome data generated |
 
+| 15 | OpenAI Codex | Rehearsal Studio development | Add guided practice, vocabulary hints, transcript review and signal feedback | Studio workspace, diagnostic replays, UI screenshot and regression coverage | Pending independent student verification | Phase 4 remains tied to its original Git commit. Physical Studio validation was deferred by the requester |
+
 The checks in the phase reports were executed by the assistant. Students must record their own verification, corrections and rationale, incorporate this log in the report and include the applicable declaration from section 21.8.
