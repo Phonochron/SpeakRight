@@ -1,0 +1,45 @@
+test_capture_failure (test_application.DesktopTests.test_capture_failure) ... ok
+test_close_initializing (test_application.DesktopTests.test_close_initializing) ... ok
+test_dpi_round_trip (test_application.DesktopTests.test_dpi_round_trip) ... ok
+test_meter_tracks_input_without_retaining_audio (test_application.DesktopTests.test_meter_tracks_input_without_retaining_audio) ... ok
+test_motion_controls (test_application.DesktopTests.test_motion_controls) ... ok
+test_no_inputs (test_application.DesktopTests.test_no_inputs) ... ok
+test_stale_session (test_application.DesktopTests.test_stale_session) ... ok
+test_start_failure (test_application.DesktopTests.test_start_failure) ... ok
+test_start_stop_final_clear (test_application.DesktopTests.test_start_stop_final_clear) ... ok
+test_conversion (test_audio.AudioTests.test_conversion) ... ok
+test_float_and_pcm_share_amplitude_convention (test_audio.AudioTests.test_float_and_pcm_share_amplitude_convention) ... ok
+test_invalid (test_audio.AudioTests.test_invalid) ... ok
+test_pcm_stereo (test_audio.AudioTests.test_pcm_stereo) ... ok
+test_known_counts (test_evaluation.WordErrors.test_known_counts) ... ok
+test_alignment_keeps_misheard_words_visible (test_rehearsal.RehearsalTests.test_alignment_keeps_misheard_words_visible) ... ok
+test_missing_words_and_unicode (test_rehearsal.RehearsalTests.test_missing_words_and_unicode) ... ok
+test_vocabulary_bounds (test_rehearsal.RehearsalTests.test_vocabulary_bounds) ... ok
+test_calibrated_gate_preserves_quiet_onset_and_tail (test_streaming.EngineTests.test_calibrated_gate_preserves_quiet_onset_and_tail) ... ok
+test_calibrated_gate_rejects_low_noise_and_spike (test_streaming.EngineTests.test_calibrated_gate_rejects_low_noise_and_spike) ... ok
+test_capture_during_decode_and_overload (test_streaming.EngineTests.test_capture_during_decode_and_overload) ... ok
+test_device_lifecycle (test_streaming.EngineTests.test_device_lifecycle) ... ok
+test_device_overflow (test_streaming.EngineTests.test_device_overflow) ... ok
+test_disconnect (test_streaming.EngineTests.test_disconnect) ... ok
+test_inference_failure (test_streaming.EngineTests.test_inference_failure) ... ok
+test_isolation (test_streaming.EngineTests.test_isolation) ... ok
+test_limits (test_streaming.EngineTests.test_limits) ... ok
+test_live_replacement_and_final (test_streaming.EngineTests.test_live_replacement_and_final) ... ok
+test_long_continuous (test_streaming.EngineTests.test_long_continuous) ... ok
+test_no_device (test_streaming.EngineTests.test_no_device) ... ok
+test_pause_and_flush (test_streaming.EngineTests.test_pause_and_flush) ... ok
+test_quiet_input_preserves_edges_and_pauses (test_streaming.EngineTests.test_quiet_input_preserves_edges_and_pauses) ... ok
+test_resampled_tail (test_streaming.EngineTests.test_resampled_tail) ... ok
+test_silence (test_streaming.EngineTests.test_silence) ... ok
+test_silence_and_isolated_spike_skip_decode (test_streaming.EngineTests.test_silence_and_isolated_spike_skip_decode) ... ok
+test_stop_during_decode (test_streaming.EngineTests.test_stop_during_decode) ... ok
+test_vad_continuous_speech_across_window_boundary (test_streaming.EngineTests.test_vad_continuous_speech_across_window_boundary) ... ok
+test_vad_suppresses_high_energy_without_speech_decision (test_streaming.EngineTests.test_vad_suppresses_high_energy_without_speech_decision) ... ok
+test_vad_uses_fixed_frames_and_preserves_preroll (test_streaming.EngineTests.test_vad_uses_fixed_frames_and_preserves_preroll) ... ok
+test_compact_layout_keeps_primary_controls_visible (test_studio.StudioTests.test_compact_layout_keeps_primary_controls_visible) ... ok
+test_script_record_edit_export_and_session_reset (test_studio.StudioTests.test_script_record_edit_export_and_session_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 4.610s
+
+OK

@@ -14,6 +14,7 @@
 - [Speech detection validation](reports/speech_detection_validation.md)
 - [User study protocol and findings](reports/user_study_protocol_and_findings.md)
 - [Studio rehearsal and validation](reports/studio_rehearsal_validation.md)
+- [Studio interface and verification](reports/studio_interface_validation.md)
 
 ## Project records
 

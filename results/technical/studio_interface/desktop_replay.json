@@ -1,0 +1,21 @@
+{
+  "row": 361,
+  "accepted_samples": 80640,
+  "distinct_visible_previews": 2,
+  "prediction": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+  "engine_released": true,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "words": 16,
+  "alignment": [
+    {
+      "type": "equal",
+      "ref_start_idx": 0,
+      "ref_end_idx": 16,
+      "hyp_start_idx": 0,
+      "hyp_end_idx": 16
+    }
+  ],
+  "review_opened": true
+}

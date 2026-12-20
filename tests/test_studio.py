@@ -68,21 +68,52 @@ class StudioTests(unittest.TestCase):
         self.wait(lambda: app.value(app.preview) == "The head shot sleeps.")
         app.stop()
         self.wait(lambda: app.state == IDLE)
+        self.assertEqual(app.take_script, "The hedgehog sleeps.")
+        app.setup()
+        dialog = descendants(self.root, tk.Toplevel)[0]
+        next_script = descendants(dialog, tk.Text)[0]
+        next_script.delete("1.0", "end")
+        next_script.insert("1.0", "A different presentation.")
+        self.button("Save setup").invoke()
+        self.assertEqual(app.script, "A different presentation.")
+        self.assertEqual(app.take_script, "The hedgehog sleeps.")
         app.review_button.invoke()
         dialog = descendants(self.root, tk.Toplevel)[0]
         comparison = descendants(dialog, ttk.Treeview)[0]
-        self.assertTrue(comparison.get_children())
+        self.assertIn("hedgehog", [comparison.item(row, "values")[0] for row in comparison.get_children()])
         edit = descendants(dialog, tk.Text)[0]
         edit.delete("1.0", "end")
         edit.insert("1.0", "The hedgehog sleeps.")
         output = Path(self.temp.name)/"transcript.txt"
-        with patch("app.studio.filedialog.asksaveasfilename", return_value=str(output)):
+        with patch("app.studio_dialogs.filedialog.asksaveasfilename", return_value=str(output)):
             self.button("Export text").invoke()
         self.assertEqual(output.read_text(encoding="utf-8"), "The hedgehog sleeps.\n")
         self.button("Apply edits").invoke()
         self.assertEqual(app.value(app.text), "The hedgehog sleeps.")
         self.assertEqual(app.original, "The head shot sleeps.")
+        app.review_button.invoke()
+        dialog = descendants(self.root, tk.Toplevel)[0]
+        self.button("Restore original").invoke()
+        self.assertEqual(app.value(descendants(dialog, tk.Text)[0]), app.original)
+        dialog.destroy()
         app.clear()
         self.assertEqual(app.value(app.text), "")
         self.assertEqual(app.original, "")
         self.assertEqual(app.terms, ("hedgehog", "habitat"))
+
+    def test_compact_layout_keeps_primary_controls_visible(self):
+        self.root.deiconify()
+        width, height = self.root.minsize()
+        self.root.geometry(f"{width}x{height}")
+        self.root.update()
+        for widget in (self.app.speed, self.app.profile, self.app.selector,
+                       self.app.start_button, self.app.stop_button, self.app.setup_button,
+                       self.app.review_button, self.app.text, self.app.preview):
+            with self.subTest(widget=widget):
+                self.assertTrue(widget.winfo_ismapped())
+                self.assertGreater(widget.winfo_height(), 1)
+                self.assertLessEqual(widget.winfo_rooty()+widget.winfo_height(),
+                                     self.root.winfo_rooty()+self.root.winfo_height())
+        self.assertEqual(self.app.speed.get(), "Normal")
+        self.app.speed.set("Off")
+        self.assertEqual(self.app.ribbon.speed.get(), "Off")

@@ -1,0 +1,18 @@
+{
+  "dpi": 120,
+  "size": [
+    1012,
+    656
+  ],
+  "visible": {
+    "start_button": true,
+    "stop_button": true,
+    "selector": true,
+    "speed": true,
+    "profile": true,
+    "setup_button": true,
+    "review_button": true,
+    "preview": true,
+    "text": true
+  }
+}

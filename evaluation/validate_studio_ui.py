@@ -1,5 +1,7 @@
 """Play a public, low-level FLEURS clip through the actual Tk rehearsal workflow."""
+import argparse
 import json
+from pathlib import Path
 from time import perf_counter
 
 import pyarrow.parquet as pq
@@ -14,7 +16,7 @@ from evaluation.evaluate import SHARD, errors
 from evaluation.validate_studio import OUT
 
 
-def main():
+def main(output=OUT, review_hold=1200):
     row = 361
     table = pq.read_table(SHARD, columns=["audio", "raw_transcription"])
     clip = load_audio(table, row)
@@ -29,7 +31,7 @@ def main():
 
     ui.enable_high_dpi()
     root = tk.Tk()
-    app = Studio(root, source=source, inputs=lambda: {"FLEURS replay": 0}, results=OUT)
+    app = Studio(root, source=source, inputs=lambda: {"FLEURS replay": 0}, results=output)
     app.script = reference
     app.update_brief()
     offset = 0
@@ -64,15 +66,15 @@ def main():
                                 **errors(reference, app.original))
             app.review_button.invoke()
             observations["review_opened"] = root.grab_current() is not None
-            root.after(1200, app.close)
+            root.after(review_hold, app.close)
             return
         root.after(16, tick)
 
-    OUT.mkdir(parents=True, exist_ok=True)
+    output.mkdir(parents=True, exist_ok=True)
     root.after(300, app.start_button.invoke)
     root.after(350, tick)
     root.mainloop()
-    (OUT/"desktop_replay.json").write_text(json.dumps(observations, indent=2), encoding="utf-8")
+    (output/"desktop_replay.json").write_text(json.dumps(observations, indent=2), encoding="utf-8")
     print(observations, flush=True)
     assert not observations.get("error") and observations["review_opened"]
     assert observations["distinct_visible_previews"] > 0 and observations["prediction"]
@@ -80,4 +82,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--output", type=Path, default=OUT)
+    parser.add_argument("--review-hold", type=int, default=1200, help="Delay in milliseconds before closing review.")
+    args = parser.parse_args()
+    main(args.output, max(0, args.review_hold))
