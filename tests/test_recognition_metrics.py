@@ -1,6 +1,6 @@
 import unittest
 
-from evaluation.evaluate import errors
+from evaluation.benchmark_recognition import errors
 
 
 class WordErrors(unittest.TestCase):

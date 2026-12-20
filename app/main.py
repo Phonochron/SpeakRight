@@ -6,9 +6,9 @@ from threading import Event, Thread
 from time import perf_counter
 import tkinter as tk
 import numpy as np
-from . import ui
+from . import desktop_ui as ui
 
-from .streaming import microphone
+from .streaming_engine import microphone
 
 RESULTS = Path(__file__).resolve().parents[1] / "results" / "technical"
 IDLE, INITIALIZING, LISTENING, FINALIZING, ERROR = (

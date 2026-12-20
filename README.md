@@ -1,85 +1,39 @@
-# SpeakRight · Whisper Base FP32
+# SpeakRight Studio
 
-Model ASR bahasa Inggris hasil fine-tuning FLEURS en_us, Trial 51 epoch 2.
-Folder model/ memuat checkpoint original Hugging Face Transformers beserta processor dan tokenizer.
+SpeakRight is an offline Windows workspace for rehearsing English presentations. Speak into your microphone, follow your script in short cues, and review what the local Whisper model heard.
 
-## SpeakRight Studio
+![SpeakRight Studio with the rehearsal stage ready to record](results/technical/studio_rehearsal_stage/ready_stage.png)
 
-Run the rehearsal workspace from the project root:
+## Start a rehearsal
+
+After [setting up Python and the model](docs/guides/installation_and_troubleshooting.md), run this command from the repository root in PowerShell.
 
 ```powershell
 .\.venv\Scripts\python.exe -m app.studio
 ```
 
-Use **Practice setup** to add a script and optional vocabulary hints. Select your microphone, start recording, and wait for **Listening**. Press **Ctrl+Enter** to start or stop a take. The signal strip follows recent microphone input. **Review** opens the script comparison, transcript editor and text export. A new take clears the previous transcript, so export it first if you need it.
+1. Choose the microphone you want to use.
+2. Open **Practice setup** if you want to add a script or vocabulary hints. Select **Show cues** to read your script in sections.
+3. Select **Start recording** and speak when **Listening** appears. The live text can change as recognition continues.
+4. Select **Stop**, then open **Review** to compare the final transcript with your script, edit the text, or export it. Starting a new take clears the previous transcript.
 
-The rehearsal stage centers live speech and keeps the completed transcript below it. After saving a script, use **Show cues** and **Previous** or **Next** to read it in sections while recording. Cue navigation is manual. Set **Motion** to **Off** for a stationary stage while retaining the signal strip. The comparison keeps the script that was active when the current take started.
+Audio is processed locally. Studio writes session metrics to `.studio-local/` and saves transcript text when you export it. See the [Studio user guide](docs/guides/studio_user_guide.md) for controls and review behavior.
 
-Studio uses Silero for speech detection by default and offers RMS compatibility. Vocabulary hints guide Whisper and can influence uncertain output. Review lets you correct mistakes while preserving the original result for comparison. The application processes audio locally and saves no audio. Studio saves timing metadata in `.studio-local/` and exports text only when you choose a file.
+## Repository layout
 
-See the [Studio verification report](docs/reports/studio_rehearsal_validation.md). The original study snapshot is commit `637926b` and uses the desktop command below.
+| Path | Purpose |
+| --- | --- |
+| [app/](app/) | Studio, the study desktop interface, audio processing and streaming recognition |
+| [inference.py](inference.py) | Local FP32 Whisper decoder and command-line transcription |
+| [model/](model/) | Whisper checkpoint, tokenizer, processor and Silero speech detection |
+| [evaluation/](evaluation/) | Recognition benchmarks, diagnostics and replay validators |
+| [tests/](tests/) | Automated tests for audio, streaming, recognition metrics and both interfaces |
+| [docs/](docs/README.md) | Setup, user guidance, reports and study protocols |
+| [results/technical/](results/technical/) | Recorded benchmark outputs, timing logs and screenshots |
+| [results/user_testing/](results/user_testing/) | Study instructions, questionnaire and collection templates |
 
-## SpeakRight desktop
+## Verification and study status
 
-From the project root after setup, run `.venv\Scripts\python.exe -m app.main`. Select a microphone and choose Start recording. Wait for LISTENING before speaking English. The live preview can change. Stop completes the transcript. Copy copies committed text. Starting again clears the previous session.
+The [Studio interface report](docs/reports/studio_interface_validation.md) records a FLEURS replay with visible cues, live previews, final transcription and review. Studio verification used replay. The English presentation study uses the desktop interface from commit `637926b` and is awaiting participant sessions. See the [study protocol and findings](docs/reports/user_study_protocol_and_findings.md) and [verification guide](docs/guides/verification_and_evidence.md).
 
-Audio and transcripts are not saved by the desktop app. The latest session timings overwrite `results/technical/phase_2_microphone.json`. See the [desktop application validation report](docs/reports/desktop_application_validation.md).
-
-## Project layout
-
-| Path | Contents |
-|---|---|
-| `app/` | Desktop interface, audio capture and incremental recognition |
-| `inference.py` | Local Whisper inference and command-line transcription |
-| `model/` | Whisper checkpoint and experimental Silero VAD artifact |
-| `evaluation/` | Reproducible benchmarks and microphone diagnostics |
-| `tests/` | Automated application and evaluation tests |
-| [`docs/`](docs/README.md) | Validation reports, protocols and AI disclosure |
-| `results/technical/` | Technical measurements, manifests and screenshots |
-| `results/user_testing/` | Study instructions, questionnaire and collection templates |
-
-## Setup CPU
-
-For a Git checkout, install Git LFS and run `git lfs pull` to fetch the Whisper checkpoint.
-
-Extract seluruh ZIP. Buka terminal di folder yang berisi inference.py. Gunakan Python 3.12 x64.
-Contoh untuk Windows PowerShell dengan virtual environment baru.
-
-```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe inference.py contoh.wav
-```
-
-Siapkan contoh.wav sendiri, WAV mono 16 kHz maksimal 30 detik. Internet diperlukan saat instalasi dependency.
-Setelah instalasi, inference membaca model lokal tanpa GPU, akun Hugging Face, atau koneksi ke komputer pembuat.
-
-## Integrasi backend
-
-Letakkan inference.py dan folder model/ berdampingan. Import sekali saat backend berjalan.
-Konversi rekaman browser WebM atau Opus menjadi PCM mono 16 kHz sebelum memanggil transcribe.
-Untuk PCM16 little-endian mentah dari WebSocket, gunakan contoh berikut.
-
-```python
-import numpy as np
-from inference import transcribe
-
-def recognize(pcm_bytes):
-    audio = np.frombuffer(pcm_bytes, dtype="<i2").astype(np.float32) / 32768
-    return {"text": transcribe(audio, sample_rate=16000)}
-```
-
-Mulai dengan satu worker dan proses inference satu per satu agar penggunaan RAM terkendali.
-Untuk pemrosesan async, jalankan fungsi blocking melalui asyncio.to_thread.
-Jika backend sebelumnya memakai faster-whisper INT8, ganti pemanggilan decoder dengan fungsi di atas.
-Jangan memasukkan folder model ke direktori static frontend.
-
-## Evaluation
-
-- FLEURS English test, 647 klip, GPU BF16, WER 8,763%.
-- Subset 30 klip pertama, CPU FP32, WER 10,149%. GPU BF16 pada subset yang sama mencapai 10,448%.
-- Hasil CPU untuk seluruh 647 klip belum diukur. Performa streaming dapat berbeda.
-
-Base model [OpenAI Whisper Base](https://huggingface.co/openai/whisper-base), lisensi MIT di Whisper-LICENSE.txt.
-Dataset [Google FLEURS](https://huggingface.co/datasets/google/fleurs), subset en_us. Dataset tidak disertakan.
+The project package identifies the Whisper Base checkpoint as FLEURS English Trial 51, epoch 2. See the [model audit](docs/reports/project_baseline_audit.md), the [OpenAI Whisper license](Whisper-LICENSE.txt), the [Silero license](model/silero/LICENSE) and the [FLEURS dataset](https://huggingface.co/datasets/google/fleurs).

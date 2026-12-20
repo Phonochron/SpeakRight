@@ -16,9 +16,9 @@ E0 runs the original local CPU FP32 decoder on clean audio. E1 adds seeded white
 uv pip install -r evaluation/requirements.txt
 curl.exe --fail --location 'https://huggingface.co/datasets/google/fleurs/resolve/d5f215a493cfee7cb1c6cf53fca907904cd02f61/en_us/test/0000.parquet' --output '.venv/fleurs-en_us-test.parquet'
 $env:HF_HUB_OFFLINE='1'
-.venv\Scripts\python.exe -B -u -m evaluation.evaluate
-.venv\Scripts\python.exe -B -m evaluation.report_results
-.venv\Scripts\python.exe -B -m evaluation.diagnose_gate
+.venv\Scripts\python.exe -B -u -m evaluation.benchmark_recognition
+.venv\Scripts\python.exe -B -m evaluation.summarize_recognition_results
+.venv\Scripts\python.exe -B -m evaluation.diagnose_energy_gate
 .venv\Scripts\python.exe -B -m unittest discover -s tests -v
 ```
 

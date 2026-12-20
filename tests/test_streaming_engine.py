@@ -4,7 +4,7 @@ from unittest.mock import patch
 
 import numpy as np
 
-from app.streaming import Session, microphone
+from app.streaming_engine import Session, microphone
 
 VOICE = np.full(800, 0.25, np.float32)
 

@@ -14,7 +14,7 @@ import numpy as np
 import pyarrow.parquet as pq
 import soundfile as sf
 
-from app.streaming import Session
+from app.streaming_engine import Session
 
 SEED = 6822001
 REVISION = "d5f215a493cfee7cb1c6cf53fca907904cd02f61"

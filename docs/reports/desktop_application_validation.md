@@ -1,5 +1,7 @@
 # Phase 2 — SpeakRight desktop
 
+Implementation notes use the source filenames from Phase 2. Reproduction commands below use the current filenames.
+
 **PARTIAL PASS.** The Windows desktop launched and displayed local Whisper updates under paced synthetic replay. The requester selected replay only. No physical microphone stream was opened. COMP6822001 sections 3, 10 and 11 still require a live demonstration. Technical evaluation and user research remain outstanding.
 
 ## Implementation
@@ -18,7 +20,7 @@ Run from the project root in Windows PowerShell with the existing Python 3.12 en
 .venv\Scripts\python.exe -m app.main
 .venv\Scripts\python.exe -B -m unittest discover -s tests -v
 $env:HF_HUB_OFFLINE='1'
-.venv\Scripts\python.exe -B -m evaluation.replay_ui
+.venv\Scripts\python.exe -B -m evaluation.validate_desktop_replay
 ```
 
 - **VERIFIED launch.** The normal entry point was started with -B via Start-Process. Device enumeration populated the selector. Windows PrintWindow captured the [actual idle window](../../results/technical/phase_2_launch.png). The window accepted Close and exited within the six-second wait. No microphone recording was requested.

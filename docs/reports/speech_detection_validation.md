@@ -22,7 +22,7 @@ Use the pinned FLEURS shard and dependencies documented in [Phase 3](recognition
 
 ```powershell
 $env:HF_HUB_OFFLINE='1'
-.venv\Scripts\python.exe -B -u -m evaluation.evaluate_silero
+.venv\Scripts\python.exe -B -u -m evaluation.benchmark_silero
 .venv\Scripts\python.exe -B -u -m evaluation.validate_microphone --silero
 .venv\Scripts\python.exe -B -m unittest discover -s tests -v
 ```

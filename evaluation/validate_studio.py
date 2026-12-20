@@ -9,9 +9,9 @@ import pyarrow.parquet as pq
 import soundfile as sf
 
 from app.rehearsal import prepare_decoder, words
-from app.vad import Silero
+from app.voice_activity import Silero
 from evaluation.calibrate_gate import load_audio
-from evaluation.evaluate import SHARD, add_noise, errors, replay
+from evaluation.benchmark_recognition import SHARD, add_noise, errors, replay
 
 OUT = Path("results/technical/studio_validation")
 

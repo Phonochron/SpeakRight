@@ -12,7 +12,7 @@ import soxr
 import torch
 import transformers
 
-from app.streaming import Session
+from app.streaming_engine import Session
 from inference import transcribe, model
 
 

@@ -9,7 +9,7 @@ from unittest.mock import patch
 import numpy as np
 
 from app.main import App, ERROR, IDLE, INITIALIZING, LISTENING, FINALIZING
-from app.streaming import Session
+from app.streaming_engine import Session
 
 
 class DesktopTests(unittest.TestCase):
@@ -115,7 +115,7 @@ class DesktopTests(unittest.TestCase):
 
     def test_dpi_round_trip(self):
         self.root.update_idletasks()
-        with patch("app.ui.window_dpi") as dpi:
+        with patch("app.desktop_ui.window_dpi") as dpi:
             for value in (96, 120, 144, 192, 120, 96):
                 dpi.return_value = value
                 self.root.event_generate("<Configure>")

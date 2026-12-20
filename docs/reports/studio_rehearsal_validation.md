@@ -29,6 +29,6 @@ The public and synthetic replay records are in [audio checks](../../results/tech
 ```powershell
 $env:HF_HUB_OFFLINE='1'
 .venv\Scripts\python.exe -B -m evaluation.validate_studio
-.venv\Scripts\python.exe -B -m evaluation.validate_studio_ui
+.venv\Scripts\python.exe -B -m evaluation.validate_studio_replay
 .venv\Scripts\python.exe -B -m unittest discover -s tests -v
 ```

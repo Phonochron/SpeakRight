@@ -1,5 +1,7 @@
 # Phase 1 — Real-time speech recognition engine
 
+This report uses the source filenames from Phase 1. The current audio and streaming modules are [audio_processing.py](../../app/audio_processing.py) and [streaming_engine.py](../../app/streaming_engine.py).
+
 **PARTIAL PASS.** Local Whisper and timed replay passed. Physical microphone verification is BLOCKED. The requester selected replay only because a human tester was unavailable. No microphone was opened. No existing application was found in this checkout. University students practising English remain a proposed audience.
 
 ## Implementation and use

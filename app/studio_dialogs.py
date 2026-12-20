@@ -4,7 +4,7 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog, ttk
 
-from . import studio_ui as view, ui
+from . import studio_ui as view, desktop_ui as ui
 from .main import IDLE, ERROR
 from .rehearsal import MAX_SCRIPT_WORDS, compare, vocabulary, words
 

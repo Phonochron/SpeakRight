@@ -7,7 +7,7 @@ import numpy as np
 import pyarrow.parquet as pq
 import soundfile as sf
 
-from evaluation.evaluate import OUT, SHARD
+from evaluation.benchmark_recognition import OUT, SHARD
 
 
 def main():

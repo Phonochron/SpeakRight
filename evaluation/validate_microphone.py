@@ -18,8 +18,8 @@ TRIALS = (
 
 def main(silero=False):
     if silero:
-        from app.vad import Silero
-        from evaluation.evaluate_silero import OUT as output
+        from app.voice_activity import Silero
+        from evaluation.benchmark_silero import OUT as output
     else:
         output = OUT
     frozen = json.loads((output/"frozen.json").read_text())

@@ -8,11 +8,11 @@ import pyarrow.parquet as pq
 
 from app.main import ERROR, IDLE, LISTENING, tk, ui
 from app.rehearsal import prepare_decoder
-from app.streaming import Session
+from app.streaming_engine import Session
 from app.studio import Studio
-from app.vad import Silero
+from app.voice_activity import Silero
 from evaluation.calibrate_gate import load_audio
-from evaluation.evaluate import SHARD, errors
+from evaluation.benchmark_recognition import SHARD, errors
 from evaluation.validate_studio import OUT
 
 

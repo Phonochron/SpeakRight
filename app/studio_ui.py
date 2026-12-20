@@ -6,7 +6,7 @@ from tkinter import ttk
 
 from PIL import Image, ImageDraw, ImageTk
 
-from . import ui
+from . import desktop_ui as ui
 
 NIGHT = "#10132b"
 PANEL = "#1a2465"

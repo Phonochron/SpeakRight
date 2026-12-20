@@ -2,7 +2,7 @@ import unittest
 
 import numpy as np
 
-from app.audio import mono, resampler
+from app.audio_processing import mono, resampler
 
 
 class AudioTests(unittest.TestCase):

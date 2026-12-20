@@ -8,9 +8,9 @@ from time import perf_counter
 import numpy as np
 import pyarrow.parquet as pq
 
-from app.vad import MODEL, Silero
+from app.voice_activity import MODEL, Silero
 from evaluation.calibrate_gate import load_audio, summarize
-from evaluation.evaluate import SEED, SHARD, add_noise, errors, replay
+from evaluation.benchmark_recognition import SEED, SHARD, add_noise, errors, replay
 
 OUT = Path("results/technical/phase_3_2")
 TECH = OUT.parent

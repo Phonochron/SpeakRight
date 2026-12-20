@@ -12,7 +12,7 @@ import numpy as np
 import pyarrow.parquet as pq
 import soundfile as sf
 
-from evaluation.evaluate import OUT as BASE, SEED, SHARD, add_noise, errors, replay
+from evaluation.benchmark_recognition import OUT as BASE, SEED, SHARD, add_noise, errors, replay
 
 OUT = Path("results/technical/phase_3_1")
 ORIGINAL = .008

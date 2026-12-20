@@ -6,8 +6,8 @@ import numpy as np
 import sounddevice as sd
 
 from app.main import App, IDLE, LISTENING, tk, ui
-from app.streaming import microphone
-from app.vad import Silero
+from app.streaming_engine import microphone
+from app.voice_activity import Silero
 
 OUT = Path("results/technical/phase_3_2/closure")
 TRIALS = [

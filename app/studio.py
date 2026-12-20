@@ -3,11 +3,11 @@ from collections import deque
 from pathlib import Path
 import re
 
-from . import studio_dialogs, studio_ui as view, ui
+from . import studio_dialogs, studio_ui as view, desktop_ui as ui
 from .main import App, ERROR, IDLE, INITIALIZING, LISTENING, tk
 from .rehearsal import prepare_decoder
-from .streaming import microphone
-from .vad import Silero
+from .streaming_engine import microphone
+from .voice_activity import Silero
 
 LOCAL = Path(__file__).resolve().parents[1] / ".studio-local"
 

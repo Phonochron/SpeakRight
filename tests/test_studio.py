@@ -10,7 +10,7 @@ from unittest.mock import patch
 import numpy as np
 
 from app.main import IDLE, LISTENING
-from app.streaming import Session
+from app.streaming_engine import Session
 from app.studio import Studio
 
 

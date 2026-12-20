@@ -5,7 +5,7 @@ from time import perf_counter
 
 import numpy as np
 
-from .audio import RATE, mono, resampler
+from .audio_processing import RATE, mono, resampler
 
 
 class Session:

@@ -7,8 +7,8 @@ import numpy as np
 import soundfile as sf
 
 from app.main import App, ERROR, IDLE, LISTENING, RESULTS
-from app.streaming import Session
-from app.ui import enable_high_dpi
+from app.streaming_engine import Session
+from app.desktop_ui import enable_high_dpi
 
 
 def main():

@@ -6,7 +6,7 @@ from statistics import median
 
 from PIL import Image, ImageDraw, ImageFont
 
-from evaluation.evaluate import OUT
+from evaluation.benchmark_recognition import OUT
 
 
 def plot_results(summary, timings):
