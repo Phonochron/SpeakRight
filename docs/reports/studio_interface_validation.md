@@ -40,3 +40,16 @@ The actual-model test is a single public replay and does not measure fresh micro
 $env:HF_HUB_OFFLINE='1'
 .venv\Scripts\python.exe -B -m evaluation.validate_studio_ui --output results/technical/studio_interface
 ```
+
+## Rehearsal stage revision
+
+The current Studio puts live words and optional reading cues in the central projection area. The microphone, detector, motion and transport controls sit in one horizontal row below the transcript. The palette uses ultramarine, white and coral. Perspective lines frame the reading area and the edge markers respond to the input level. Motion Off keeps the markers static while the signal strip continues to report real input.
+
+Practice setup supplies a script. Show cues opens manual Previous and Next navigation during the same take. Short sentences stay together. A long passage is split into smaller sections. The recognized text remains visible separately. Review and export still use the original and editable transcript paths, and comparison still uses the script frozen at Start.
+
+The first compact check found the cue container could push the live preview out of view. The final stage allocates separate regions to both. The [compact check](../../results/technical/studio_stage/compact_layout.json) verified the controls and preview at 120 DPI and a 1000 × 650 client area. The [regression log](../../results/technical/studio_stage/regression_tests.txt) covers 41 tests, including cue navigation during capture and preservation of the preview. The [public FLEURS replay](../../results/technical/studio_stage/desktop_replay.json) verified visible cues and live preview together, final text and review. See the [ready stage](../../results/technical/studio_stage/ready_stage.png) and [live stage](../../results/technical/studio_stage/live_stage.png). This revision used replay and did not open a physical microphone.
+
+```powershell
+$env:HF_HUB_OFFLINE='1'
+.venv\Scripts\python.exe -B -m evaluation.validate_studio_ui --output results/technical/studio_stage --cues --capture
+```

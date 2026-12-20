@@ -13,7 +13,7 @@ Run the rehearsal workspace from the project root:
 
 Use **Practice setup** to add a script and optional vocabulary hints. Select your microphone, start recording, and wait for **Listening**. Press **Ctrl+Enter** to start or stop a take. The signal strip follows recent microphone input. **Review** opens the script comparison, transcript editor and text export. A new take clears the previous transcript, so export it first if you need it.
 
-The dark sound panel shows input activity and the paper workspace keeps the live preview separate from the transcript. Set **Motion** to **Off** for a stationary acoustic display. You can edit the setup for the next take while reviewing the current one. The comparison keeps the script that was active when the current take started.
+The rehearsal stage centers live speech and keeps the completed transcript below it. After saving a script, use **Show cues** and **Previous** or **Next** to read it in sections while recording. Cue navigation is manual. Set **Motion** to **Off** for a stationary stage while retaining the signal strip. The comparison keeps the script that was active when the current take started.
 
 Studio uses Silero for speech detection by default and offers RMS compatibility. Vocabulary hints guide Whisper and can influence uncertain output. Review lets you correct mistakes while preserving the original result for comparison. The application processes audio locally and saves no audio. Studio saves timing metadata in `.studio-local/` and exports text only when you choose a file.
 

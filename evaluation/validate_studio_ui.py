@@ -16,7 +16,7 @@ from evaluation.evaluate import SHARD, errors
 from evaluation.validate_studio import OUT
 
 
-def main(output=OUT, review_hold=1200):
+def main(output=OUT, review_hold=1200, cues=False, capture=False):
     row = 361
     table = pq.read_table(SHARD, columns=["audio", "raw_transcription"])
     clip = load_audio(table, row)
@@ -34,6 +34,8 @@ def main(output=OUT, review_hold=1200):
     app = Studio(root, source=source, inputs=lambda: {"FLEURS replay": 0}, results=output)
     app.script = reference
     app.update_brief()
+    if cues:
+        app.toggle_cues()
     offset = 0
     previews = set()
     observations = {}
@@ -49,10 +51,21 @@ def main(output=OUT, review_hold=1200):
             text = app.value(app.preview)
             if text and app.preview.winfo_ismapped():
                 previews.add(text)
-            capture = perf_counter()-app.started
+                observations["cues_visible_during_preview"] = bool(app.cue_panel.winfo_ismapped())
+                if capture and "live_screenshot" not in observations:
+                    from PIL import ImageGrab
+                    handle = int(root.wm_frame(), 0)
+                    try:
+                        root.update_idletasks()
+                        ImageGrab.grab(window=handle).save(output/"live_stage.png")
+                        observations["live_screenshot"] = True
+                    except OSError as exc:
+                        observations["live_screenshot"] = False
+                        observations["screenshot_error"] = str(exc)
+            elapsed = perf_counter()-app.started
             while offset < len(clip):
                 block = clip[offset:offset+audio_session.block]
-                if (offset+len(block))/16000 > capture:
+                if (offset+len(block))/16000 > elapsed:
                     break
                 if not audio_session.feed(block):
                     break
@@ -78,6 +91,10 @@ def main(output=OUT, review_hold=1200):
     print(observations, flush=True)
     assert not observations.get("error") and observations["review_opened"]
     assert observations["distinct_visible_previews"] > 0 and observations["prediction"]
+    if cues:
+        assert observations["cues_visible_during_preview"]
+    if capture:
+        assert observations["live_screenshot"]
     assert observations["engine_released"] and offset == len(clip)
 
 
@@ -85,5 +102,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, default=OUT)
     parser.add_argument("--review-hold", type=int, default=1200, help="Delay in milliseconds before closing review.")
+    parser.add_argument("--cues", action="store_true", help="Verify the script cue panel during replay.")
+    parser.add_argument("--capture", action="store_true", help="Capture the Windows stage during a live preview.")
     args = parser.parse_args()
-    main(args.output, max(0, args.review_hold))
+    main(args.output, max(0, args.review_hold), args.cues, args.capture)

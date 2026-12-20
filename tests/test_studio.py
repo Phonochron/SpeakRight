@@ -117,3 +117,25 @@ class StudioTests(unittest.TestCase):
         self.assertEqual(self.app.speed.get(), "Normal")
         self.app.speed.set("Off")
         self.assertEqual(self.app.ribbon.speed.get(), "Off")
+
+    def test_cues_remain_navigable_during_recording(self):
+        app = self.app
+        app.script = "The hedgehog sleeps. It wakes when the garden is quiet."
+        app.update_brief()
+        app.cue_button.invoke()
+        self.assertEqual(app.cue_count.cget("text"), "Cue 1 of 2")
+        app.start()
+        self.wait(lambda: app.state == LISTENING)
+        app.next_cue.invoke()
+        self.assertEqual(app.cue_count.cget("text"), "Cue 2 of 2")
+        self.assertTrue(app.next_cue.instate(["disabled"]))
+        self.session.feed(np.ones(800, dtype=np.float32) / 3)
+        self.wait(lambda: app.value(app.preview) == "The head shot sleeps.")
+        app.previous_cue.invoke()
+        self.assertIn("hedgehog", app.cue_words.cget("text"))
+        self.assertEqual(app.value(app.preview), "The head shot sleeps.")
+        app.cue_button.invoke()
+        self.assertFalse(app.cue_panel.winfo_manager())
+        app.stop()
+        self.wait(lambda: app.state == IDLE)
+        self.assertEqual(app.value(app.text), "The head shot sleeps.")

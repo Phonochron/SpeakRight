@@ -28,7 +28,7 @@ def setup(app):
     dialog, panel = dialog_for(app, "Prepare your rehearsal")
     view.label(panel, "Rehearsal script", 16, bold=True).pack(anchor="w")
     view.label(panel, "Optional. Compare your words with the script after recording.", color=view.SOFT).pack(anchor="w", pady=(2, 8))
-    script_area, script = view.text_box(panel, 8, ("Georgia", 12), "#fffdf3")
+    script_area, script = view.text_box(panel, 8, ("Georgia", 12), view.EDITOR)
     script_area.pack(fill="both", expand=True)
     script.insert("1.0", app.script)
     view.label(panel, "Vocabulary hints", 12, bold=True).pack(anchor="w", pady=(12, 0))
@@ -36,7 +36,7 @@ def setup(app):
     terms = ttk.Entry(panel)
     terms.insert(0, ", ".join(app.terms))
     terms.pack(fill="x")
-    error = view.label(panel, "", color="#943d30")
+    error = view.label(panel, "", color=view.RED)
     error.pack(fill="x", pady=5)
     def save_setup():
         text = app.value(script).strip()
@@ -69,7 +69,7 @@ def review(app):
     tabs.add(editor_panel, text="Edit transcript")
     tabs.add(comparison, text="Script comparison")
     view.label(editor_panel, "Edit misheard words before copying or exporting.", color=view.SOFT).pack(anchor="w", pady=(0, 8))
-    edit_area, edit = view.text_box(editor_panel, 9, ("Georgia", 12), "#fffdf3")
+    edit_area, edit = view.text_box(editor_panel, 9, ("Georgia", 12), view.EDITOR)
     edit_area.pack(fill="both", expand=True)
     edit.insert("1.0", app.value(app.text))
     actions = ui.row(editor_panel, pady=(10, 0))
@@ -104,13 +104,14 @@ def review(app):
         alignment = compare(app.take_script, app.original) if app.take_script.strip() else []
     except ValueError as exc:
         alignment = []
-        view.label(comparison, str(exc), color="#943d30").pack(anchor="w")
+        view.label(comparison, str(exc), color=view.RED).pack(anchor="w")
     if alignment:
         counts = Counter(x.kind for x in alignment)
         view.label(comparison, "Original recognition compared with your script", 12, bold=True).pack(anchor="w")
         totals = "  ·  ".join(f"{counts[k]} {k.lower()}" for k in ("Match", "Changed", "Missing", "Extra"))
         view.label(comparison, totals, color=view.SOFT).pack(anchor="w", pady=(2, 8))
-        table = ttk.Treeview(comparison, columns=("reference","recognized"), height=7)
+        table = ttk.Treeview(comparison, columns=("reference","recognized"), height=7,
+                             style="Studio.Treeview")
         table.heading("#0", text="Result")
         table.heading("reference", text="Script")
         table.heading("recognized", text="Recognized")

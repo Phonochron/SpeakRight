@@ -1,0 +1,22 @@
+{
+  "dpi": 120,
+  "size": [
+    1000,
+    650
+  ],
+  "visible": {
+    "start_button": true,
+    "stop_button": true,
+    "selector": true,
+    "speed": true,
+    "profile": true,
+    "setup_button": true,
+    "review_button": true,
+    "cue_button": true,
+    "next_cue": true,
+    "previous_cue": true,
+    "preview": true,
+    "text": true
+  },
+  "preview_height_px": 73
+}

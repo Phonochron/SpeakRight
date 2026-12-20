@@ -28,5 +28,6 @@
 | 15 | OpenAI Codex | Rehearsal Studio development | Add guided practice, vocabulary hints, transcript review and signal feedback | Studio workspace, diagnostic replays, UI screenshot and regression coverage | Pending independent student verification | Phase 4 remains tied to its original Git commit. Physical Studio validation was deferred by the requester |
 
 | 16 | OpenAI Codex | Studio interface refinement | Research recording product interfaces, redesign the Studio workspace and verify the existing interactions | Acoustic signal panel, modular layout and review dialogs, compact-window correction and replay evidence | Pending independent student verification | Studio development stays separate from the Phase 4 snapshot |
+| 17 | OpenAI Codex | Rehearsal stage revision | Replace the split layout with a central reading stage, add manual cue navigation and verify preview | Projection layout, cue navigation, compact layout correction, Windows screenshots and replay evidence | Pending independent student verification | Recording engine and Phase 4 baseline retained |
 
 The checks in the phase reports were executed by the assistant. Students must record their own verification, corrections and rationale, incorporate this log in the report and include the applicable declaration from section 21.8.
